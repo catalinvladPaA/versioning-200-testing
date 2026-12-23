@@ -1,56 +1,55 @@
 {
   "Kind": "AppBuilder.Workflow",
   "Format": 1,
-  "GlobalId": "6bc6804a-baac-58ce-ab2f-399cb2018f01",
-  "Name": "Repro 13079 Main Renamed",
+  "GlobalId": "0fb58214-0a10-5137-9a0d-a29bae2de729",
+  "Name": "Repro 13079 Child",
   "Model": {
-    "Description": "Main version three (moved, no deps)",
-    "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
-    "NamespaceName": "Repro13079",
+    "Description": "Child run by Main",
+    "Namespace": "03b121a8-9a96-5fa8-b111-ae09ad3338ec",
+    "NamespaceName": "Repro13079Dep",
     "IsDebug": false,
     "RestrictExecute": false,
     "Permissions": [],
     "Inputs": [
       {
-        "Name": "Label",
+        "Name": "Text",
         "InputType": "Text",
         "Required": false,
-        "DefaultValue": "Third",
         "Order": 0
       }
     ],
     "Outputs": [
       {
-        "Name": "DepId",
+        "Name": "Echo",
         "InputType": "Text",
         "Required": false,
-        "DefaultValue": "[DepId]",
+        "DefaultValue": "[Echo]",
         "Order": 0
       }
     ],
     "Actions": [
       {
-        "GlobalId": "bfb05e2f-60e4-43f4-8b8b-10d7679c0848",
+        "GlobalId": "bef55bc4-d996-423a-9c95-292e0984e50a",
         "ActionType": "ApplyTokens",
-        "Description": "No deps any more",
+        "Description": "Echo",
         "OrderIndex": 0,
         "IsDisabled": false,
-        "DiagramUID": "Activity_0l1vk1l",
+        "DiagramUID": "Activity_011ypwmz",
         "ActionParameters": [
           {
-            "GlobalId": "594243fc-277b-4875-9d39-5ce38c9eb17d",
+            "GlobalId": "741a84e5-7a9f-44d5-9947-1b6a7c1ad3c5",
             "Name": "RecursionCount",
             "Value": "1",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "0fb670b0-9644-4880-9a14-a193c361ea40",
+            "GlobalId": "93ca56e8-1913-480b-9059-05be380adcce",
             "Name": "Tokens",
             "Value": [
               {
-                "name": "DepId",
-                "value": "none"
+                "name": "Echo",
+                "value": "child [Text]"
               }
             ],
             "IsExpression": false,
@@ -60,7 +59,7 @@
       }
     ],
     "Diagram": {
-      "File": "Repro 13079 Main Renamed.bpmn",
+      "File": "Repro 13079 Child.bpmn",
       "Layout": "OneLine"
     }
   }
