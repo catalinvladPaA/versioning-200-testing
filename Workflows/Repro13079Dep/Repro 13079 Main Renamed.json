@@ -2,9 +2,9 @@
   "Kind": "AppBuilder.Workflow",
   "Format": 1,
   "GlobalId": "6bc6804a-baac-58ce-ab2f-399cb2018f01",
-  "Name": "Repro 13079 Main",
+  "Name": "Repro 13079 Main Renamed",
   "Model": {
-    "Description": "Main version one",
+    "Description": "Main version two (renamed)",
     "Namespace": "03b121a8-9a96-5fa8-b111-ae09ad3338ec",
     "NamespaceName": "Repro13079Dep",
     "IsDebug": false,
@@ -30,7 +30,7 @@
     ],
     "Actions": [
       {
-        "GlobalId": "87eae119-f536-4b66-b63f-ddd42c3f8738",
+        "GlobalId": "b04fadb9-aff4-49ed-8de7-8a1da0126972",
         "ActionType": "PlantAnApp.CreateEntity.de673a76-21ab-5cf3-b29c-706694bb74f9",
         "Description": "Create the dep",
         "OrderIndex": 0,
@@ -38,21 +38,21 @@
         "DiagramUID": "Activity_0l1vk1l",
         "ActionParameters": [
           {
-            "GlobalId": "fc157740-1c36-4e5d-8c54-684d97fcd240",
+            "GlobalId": "ed2e7226-696b-4fae-9b58-d56e7a9176d9",
             "Name": "Amount",
             "Value": "1",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "d5b04226-6df0-4b9f-8c63-3dd54fb5b18f",
+            "GlobalId": "c7b4f144-8b38-411b-b12f-052f66de4ec8",
             "Name": "Label",
             "Value": "[Label]",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "5fe09265-35d7-43ba-ac66-b262a0da4963",
+            "GlobalId": "c4f5bd36-275d-4c3a-969e-5b79187ddab9",
             "Name": "OutputToken",
             "Value": "DepId",
             "IsExpression": false,
@@ -61,7 +61,7 @@
         ]
       },
       {
-        "GlobalId": "cff18fb1-8cfb-4c3c-bf19-8c5504794dd2",
+        "GlobalId": "0a20cf8f-d090-47b5-b5e0-27853ec91821",
         "ActionType": "ExecuteWorkflowGeneric",
         "Description": "Run the child",
         "OrderIndex": 1,
@@ -69,26 +69,26 @@
         "DiagramUID": "Activity_1krvycm",
         "ActionParameters": [
           {
-            "GlobalId": "3a881d76-9ed6-45cc-854c-a8911771db94",
+            "GlobalId": "72b724a9-f120-4177-8130-e75e6692d067",
             "Name": "BaseOutputTokenName",
             "Value": "N",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "c6eb1d1a-734b-49fd-8098-0d0e34face9b",
+            "GlobalId": "8bb9b6aa-5138-4cbe-898b-5b34a252dcf7",
             "Name": "WorkflowGlobalId",
             "Value": "0fb58214-0a10-5137-9a0d-a29bae2de729",
             "IsExpression": true,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "464ca368-df71-46a1-b79e-5becc959193e",
+            "GlobalId": "7573986b-8959-4c84-b3ee-dc863406af7d",
             "Name": "WorkflowInputsList",
             "Value": [
               {
                 "WorkflowInputName": {
-                  "GlobalId": "2546cfff-f568-4563-bf52-129b46c42b5d",
+                  "GlobalId": "b2b19d1c-38a0-47f2-91da-098cff8c1e40",
                   "Name": "WorkflowInputName",
                   "Value": {
                     "IsExpression": true,
@@ -99,7 +99,7 @@
                   "OrderIndex": 0
                 },
                 "WorkflowInputValue": {
-                  "GlobalId": "4e4d3f77-fb29-48c7-830b-9c9e2bea5846",
+                  "GlobalId": "9cf11a39-655a-4173-9602-50800388fd99",
                   "Name": "WorkflowInputValue",
                   "Value": {
                     "IsExpression": false,
@@ -121,7 +121,7 @@
       "0fb58214-0a10-5137-9a0d-a29bae2de729": "Repro 13079 Child"
     },
     "Diagram": {
-      "File": "Repro 13079 Main.bpmn",
+      "File": "Repro 13079 Main Renamed.bpmn",
       "Layout": "OneLine"
     }
   }
