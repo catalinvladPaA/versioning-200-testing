@@ -1,12 +1,12 @@
 {
   "Kind": "ApiEndpoint.Method",
   "Format": 1,
-  "GlobalId": "3ad9b5c7-5bad-47f4-b756-17c887022ac0",
-  "Name": "Repro13079Extra",
+  "GlobalId": "d6b88868-82cf-4d73-9cc2-c2ce2197163b",
+  "Name": "Repro13079Item",
   "Model": {
     "HttpMethod": "POST",
-    "UrlPath": "Repro13079Extra",
-    "Description": "Creates a new record of type Repro 13079 Extra",
+    "UrlPath": "Repro13079Item",
+    "Description": "Creates a new record of type Repro 13079 Item",
     "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
     "NamespaceName": "Repro13079",
     "IsEnabled": true,
@@ -23,11 +23,11 @@
     "CrossDomainPolicy": "PortalAliasesOnly",
     "CacheResponse": false,
     "Metadata": {
-      "PAP_InternalIdentifier": "CREATE.dce95349-ac72-5f56-9c3f-a382a5ad6e44"
+      "PAP_InternalIdentifier": "CREATE.02172e86-5fa5-522d-bd57-fe28695db98b"
     },
     "Inputs": [
       {
-        "Name": "Code",
+        "Name": "Title",
         "InputType": "text",
         "IsEnabled": true,
         "Validators": [
@@ -35,58 +35,70 @@
             "Type": "default-required",
             "IsEnabled": false,
             "Parameters": {
-              "Message": "Code is required."
+              "Message": "Title is required."
             },
             "Metadata": {
               "PAP_InternalIdentifier": "Api.InputField.RequiredValidator"
             }
           }
         ]
+      },
+      {
+        "Name": "Qty",
+        "InputType": "text",
+        "IsEnabled": true
       }
     ],
     "Actions": [
       {
-        "GlobalId": "5da7f062-2ec3-49cf-ba1b-fc769115488b",
-        "ActionType": "PlantAnApp.CreateEntity.dce95349-ac72-5f56-9c3f-a382a5ad6e44",
+        "GlobalId": "8be44869-3810-4a76-8a97-14eed1f06cf6",
+        "ActionType": "PlantAnApp.CreateEntity.02172e86-5fa5-522d-bd57-fe28695db98b",
         "OrderIndex": 0,
         "IsDisabled": false,
         "ActionParameters": [
           {
-            "GlobalId": "3c8bcbd8-f7f2-4ed0-8d10-ea227fefead3",
-            "Name": "Code",
-            "Value": "[Code]",
+            "GlobalId": "ef92bef3-3785-424e-ac94-550fa0f3e2ac",
+            "Name": "OutputToken",
+            "Value": "CreatedRecordId",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "d0ea080f-f860-45f4-8360-2b19e54f0857",
-            "Name": "OutputToken",
-            "Value": "CreatedRecordId",
+            "GlobalId": "18125ff7-1408-421d-81f5-ca98ae3f8639",
+            "Name": "Qty",
+            "Value": "[Qty]",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "91a88736-b420-4930-9640-2c3a37ee37e8",
+            "Name": "Title",
+            "Value": "[Title]",
             "IsExpression": false,
             "OrderIndex": 0
           }
         ],
         "Metadata": {
           "PAP_InternalIdentifier": "Api.CreateEntity",
-          "EntityIdentifier": "dce95349-ac72-5f56-9c3f-a382a5ad6e44",
+          "EntityIdentifier": "02172e86-5fa5-522d-bd57-fe28695db98b",
           "IsUidEnabled": "True"
         }
       },
       {
-        "GlobalId": "d35b0b94-7dcb-4ee4-b2f2-900b4ef954e0",
-        "ActionType": "PlantAnApp.ReadEntity.dce95349-ac72-5f56-9c3f-a382a5ad6e44",
+        "GlobalId": "a93c476d-0def-4074-ad3f-c6e7df844564",
+        "ActionType": "PlantAnApp.ReadEntity.02172e86-5fa5-522d-bd57-fe28695db98b",
         "OrderIndex": 1,
         "IsDisabled": false,
         "ActionParameters": [
           {
-            "GlobalId": "0bebd2f7-1930-4d29-a4df-9a4158318fab",
+            "GlobalId": "8b1f540b-2dcb-4cfd-affb-09a9d7c70341",
             "Name": "OutputToken",
             "Value": "CreatedRecord",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "10eb9fa2-d2ed-43a2-a18c-6aef1844c005",
+            "GlobalId": "af5908d1-bac4-4866-8297-4bcbe4ad17b5",
             "Name": "RecordId",
             "Value": "[CreatedRecordId]",
             "IsExpression": false,
@@ -95,18 +107,18 @@
         ],
         "Metadata": {
           "PAP_InternalIdentifier": "Api.ReadEntity",
-          "EntityIdentifier": "dce95349-ac72-5f56-9c3f-a382a5ad6e44",
+          "EntityIdentifier": "02172e86-5fa5-522d-bd57-fe28695db98b",
           "IsUidEnabled": "True"
         }
       },
       {
-        "GlobalId": "8a3634ee-ed28-4d23-a6c9-fdf0c941cb9c",
+        "GlobalId": "05841108-9c50-4324-a327-9adafbd7382a",
         "ActionType": "JsonObject",
         "OrderIndex": 2,
         "IsDisabled": false,
         "ActionParameters": [
           {
-            "GlobalId": "c2f44c8c-44b1-4aa4-a6a1-72ae4c79d4a7",
+            "GlobalId": "9e7e8a5c-d4e5-4546-9ec6-bdae96dee304",
             "Name": "Fields",
             "Value": [
               {
@@ -114,27 +126,31 @@
                 "value": "[CreatedRecordId]"
               },
               {
-                "name": "Code",
-                "value": "[CreatedRecord:Code]"
+                "name": "Title",
+                "value": "[CreatedRecord:Title]"
+              },
+              {
+                "name": "Qty",
+                "value": "[CreatedRecord:Qty]"
               }
             ],
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "23d970d1-bdca-41c0-885b-5825b94d4db1",
+            "GlobalId": "8ead7eb1-ce08-4a9d-842c-541021c62ec8",
             "Name": "Headers",
             "Value": [
               {
                 "name": "Location",
-                "value": "http://invs-versioning200.apps.plantanapp.com/api/Repro13079Extra?recordId=[CreatedRecordId]"
+                "value": "http://invs-versioning200.apps.plantanapp.com/api/Repro13079Item?recordId=[CreatedRecordId]"
               }
             ],
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "d3239bc8-d361-4b21-87ee-ba039a090069",
+            "GlobalId": "bb5bc6a9-6dc0-4a28-8e2e-d43349331597",
             "Name": "HttpCode",
             "Value": "201 Created",
             "IsExpression": false,

@@ -4,7 +4,7 @@
   "GlobalId": "fa47d07a-07db-5d45-ac80-499b1976eed4",
   "Name": "Repro 13079 Flow",
   "Model": {
-    "Description": "Version two of the flow",
+    "Description": "Version one of the flow",
     "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
     "NamespaceName": "Repro13079",
     "IsDebug": false,
@@ -15,7 +15,7 @@
         "Name": "Who",
         "InputType": "Text",
         "Required": false,
-        "DefaultValue": "Everyone",
+        "DefaultValue": "World",
         "Order": 0
       }
     ],
@@ -30,56 +30,27 @@
     ],
     "Actions": [
       {
-        "GlobalId": "fb7d3ced-049b-4862-a655-39f1b77c46e3",
+        "GlobalId": "266002c0-b698-41be-8704-d14b05c5e016",
         "ActionType": "ApplyTokens",
-        "Description": "Greet v2",
+        "Description": "Greet v1",
         "OrderIndex": 0,
         "IsDisabled": false,
         "DiagramUID": "Activity_0vaeqm0",
         "ActionParameters": [
           {
-            "GlobalId": "f30120e4-9f5f-4aa4-87ec-9b7a1e59922d",
+            "GlobalId": "41688a97-b69b-430b-aa3c-6e8fc5733038",
             "Name": "RecursionCount",
             "Value": "1",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "b987f004-6d20-4a81-8d27-a7733d1f7af6",
+            "GlobalId": "3df2492d-9bfc-4a12-b074-e6e8e115b167",
             "Name": "Tokens",
             "Value": [
               {
                 "name": "Greeting",
-                "value": "Hi [Who]"
-              }
-            ],
-            "IsExpression": false,
-            "OrderIndex": 0
-          }
-        ]
-      },
-      {
-        "GlobalId": "622fd89a-92c8-4be7-bfa6-3b8692d0f7e4",
-        "ActionType": "ApplyTokens",
-        "Description": "Second step v2",
-        "OrderIndex": 1,
-        "IsDisabled": false,
-        "DiagramUID": "Activity_1vkecaz",
-        "ActionParameters": [
-          {
-            "GlobalId": "e47d456a-3fe7-488a-a512-bd48cc0d680f",
-            "Name": "RecursionCount",
-            "Value": "1",
-            "IsExpression": false,
-            "OrderIndex": 0
-          },
-          {
-            "GlobalId": "80394ee5-6f8e-4a2c-816b-caf19098b3de",
-            "Name": "Tokens",
-            "Value": [
-              {
-                "name": "Y",
-                "value": "2"
+                "value": "Hello [Who]"
               }
             ],
             "IsExpression": false,
