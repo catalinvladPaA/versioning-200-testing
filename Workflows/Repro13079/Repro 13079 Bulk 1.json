@@ -4,7 +4,7 @@
   "GlobalId": "a9736320-2f91-5cfa-beea-78b2d030a86a",
   "Name": "Repro 13079 Bulk 1",
   "Model": {
-    "Description": "Bulk 1 to make a commit job",
+    "Description": "Bulk 1 to make a commit job (edit 2)",
     "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
     "NamespaceName": "Repro13079",
     "IsDebug": false,
@@ -14,7 +14,7 @@
     "Outputs": [],
     "Actions": [
       {
-        "GlobalId": "3bdb0e1f-bd61-4cdb-9779-ed4b495c151e",
+        "GlobalId": "62b44d4a-efc1-4331-92af-aa87780071df",
         "ActionType": "ApplyTokens",
         "Description": "Nothing",
         "OrderIndex": 0,
@@ -22,14 +22,14 @@
         "DiagramUID": "Activity_0175zssp",
         "ActionParameters": [
           {
-            "GlobalId": "c2ad8da0-60b8-48e4-a616-a59691adf219",
+            "GlobalId": "4d045431-2194-4579-819d-14fa86c992d1",
             "Name": "RecursionCount",
             "Value": "1",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "2afcf0c3-c63c-4aec-b9e0-0e66b6e77639",
+            "GlobalId": "88586c89-ab6f-49fd-baf4-76a059d170ed",
             "Name": "Tokens",
             "Value": [
               {
