@@ -1,0 +1,51 @@
+{
+  "Kind": "AppBuilder.Workflow",
+  "Format": 1,
+  "GlobalId": "a2df5d17-95fa-5e96-9d8b-22ca367fbc83",
+  "Name": "Repro 13079 Bulk 2",
+  "Model": {
+    "Description": "Bulk 2 to make a commit job",
+    "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
+    "NamespaceName": "Repro13079",
+    "IsDebug": false,
+    "RestrictExecute": false,
+    "Permissions": [],
+    "Inputs": [],
+    "Outputs": [],
+    "Actions": [
+      {
+        "GlobalId": "ad53c504-c529-4b6d-91da-0f573d0c3fdc",
+        "ActionType": "ApplyTokens",
+        "Description": "Nothing",
+        "OrderIndex": 0,
+        "IsDisabled": false,
+        "DiagramUID": "Activity_0198t5xx",
+        "ActionParameters": [
+          {
+            "GlobalId": "5274f4f3-195d-418a-8ba4-1fc3e862b3a9",
+            "Name": "RecursionCount",
+            "Value": "1",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "da1b0e34-5767-4be9-9727-c7d4872e0066",
+            "Name": "Tokens",
+            "Value": [
+              {
+                "name": "Z",
+                "value": "2"
+              }
+            ],
+            "IsExpression": false,
+            "OrderIndex": 0
+          }
+        ]
+      }
+    ],
+    "Diagram": {
+      "File": "Repro 13079 Bulk 2.bpmn",
+      "Layout": "OneLine"
+    }
+  }
+}
