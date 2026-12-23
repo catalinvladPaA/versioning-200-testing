@@ -1,0 +1,67 @@
+{
+  "Kind": "AppBuilder.Workflow",
+  "Format": 1,
+  "GlobalId": "fa47d07a-07db-5d45-ac80-499b1976eed4",
+  "Name": "Repro 13079 Flow",
+  "Model": {
+    "Description": "Version one of the flow",
+    "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
+    "NamespaceName": "Repro13079",
+    "IsDebug": false,
+    "RestrictExecute": false,
+    "Permissions": [],
+    "Inputs": [
+      {
+        "Name": "Who",
+        "InputType": "Text",
+        "Required": false,
+        "DefaultValue": "World",
+        "Order": 0
+      }
+    ],
+    "Outputs": [
+      {
+        "Name": "Greeting",
+        "InputType": "Text",
+        "Required": false,
+        "DefaultValue": "[Greeting]",
+        "Order": 0
+      }
+    ],
+    "Actions": [
+      {
+        "GlobalId": "266002c0-b698-41be-8704-d14b05c5e016",
+        "ActionType": "ApplyTokens",
+        "Description": "Greet v1",
+        "OrderIndex": 0,
+        "IsDisabled": false,
+        "DiagramUID": "Activity_0vaeqm0",
+        "ActionParameters": [
+          {
+            "GlobalId": "41688a97-b69b-430b-aa3c-6e8fc5733038",
+            "Name": "RecursionCount",
+            "Value": "1",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "3df2492d-9bfc-4a12-b074-e6e8e115b167",
+            "Name": "Tokens",
+            "Value": [
+              {
+                "name": "Greeting",
+                "value": "Hello [Who]"
+              }
+            ],
+            "IsExpression": false,
+            "OrderIndex": 0
+          }
+        ]
+      }
+    ],
+    "Diagram": {
+      "File": "Repro 13079 Flow.bpmn",
+      "Layout": "OneLine"
+    }
+  }
+}

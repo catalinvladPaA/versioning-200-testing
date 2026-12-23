@@ -1,0 +1,44 @@
+{
+  "Kind": "AppBuilder.Entity",
+  "Format": 1,
+  "GlobalId": "02172e86-5fa5-522d-bd57-fe28695db98b",
+  "Name": "Repro 13079 Item",
+  "Model": {
+    "PluralName": "Repro 13079 Items",
+    "Icon": "table",
+    "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
+    "NamespaceName": "Repro13079",
+    "RecordName": "03f4f743-c73b-5878-823c-f5882dccc50c",
+    "EnableIndexing": false,
+    "ShowDashboardModule": false,
+    "GenerateApiAccess": true,
+    "DisplayInMenu": false,
+    "SupportsOwnership": false,
+    "FormEngine": "Form2",
+    "Page": "05ddfa2e-796f-4b2d-8a98-ffc5c3ca1478",
+    "Properties": [
+      {
+        "GlobalId": "03f4f743-c73b-5878-823c-f5882dccc50c",
+        "Name": "Title",
+        "Type": "Text",
+        "IsRequired": true,
+        "IsSearchable": true,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 1
+      },
+      {
+        "GlobalId": "ccb0a0ae-e627-51b7-88cd-b141d1561e5e",
+        "Name": "Qty",
+        "Type": "Integer",
+        "IsRequired": false,
+        "IsSearchable": false,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 2
+      }
+    ],
+    "Relations": [],
+    "Permissions": []
+  }
+}

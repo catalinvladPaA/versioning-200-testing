@@ -1,0 +1,137 @@
+{
+  "Kind": "ApiEndpoint.Method",
+  "Format": 1,
+  "GlobalId": "4813e484-6260-4bef-958c-ddfdb570f198",
+  "Name": "Repro13079Item",
+  "Model": {
+    "HttpMethod": "PUT",
+    "UrlPath": "Repro13079Item",
+    "Description": "Updates the information of the provided Repro 13079 Item record",
+    "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
+    "NamespaceName": "Repro13079",
+    "IsEnabled": true,
+    "UseDetailedValidationResponse": false,
+    "IsDebug": false,
+    "Access": "JWT",
+    "Roles": [
+      "Admins",
+      "Citizen Developers",
+      "Low-Code Engineer",
+      "Managers"
+    ],
+    "OAuthValidateAudience": false,
+    "CrossDomainPolicy": "PortalAliasesOnly",
+    "CacheResponse": false,
+    "Metadata": {
+      "PAP_InternalIdentifier": "UPDATE.02172e86-5fa5-522d-bd57-fe28695db98b"
+    },
+    "Inputs": [
+      {
+        "Name": "RecordId",
+        "InputType": "text",
+        "IsEnabled": true,
+        "Validators": [
+          {
+            "Type": "default-required",
+            "IsEnabled": false,
+            "Parameters": {
+              "Message": "RecordId is required."
+            },
+            "Metadata": {
+              "PAP_InternalIdentifier": "Api.InputField.RequiredValidator"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Title",
+        "InputType": "text",
+        "IsEnabled": true,
+        "Validators": [
+          {
+            "Type": "default-required",
+            "IsEnabled": false,
+            "Parameters": {
+              "Message": "Title is required."
+            },
+            "Metadata": {
+              "PAP_InternalIdentifier": "Api.InputField.RequiredValidator"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Qty",
+        "InputType": "text",
+        "IsEnabled": true
+      }
+    ],
+    "Actions": [
+      {
+        "GlobalId": "01571eb7-8d5c-4625-aa38-fccea97dc649",
+        "ActionType": "PlantAnApp.UpdateEntity.02172e86-5fa5-522d-bd57-fe28695db98b",
+        "OrderIndex": 0,
+        "IsDisabled": false,
+        "ActionParameters": [
+          {
+            "GlobalId": "55f82392-3fec-4d25-858e-22293865fd07",
+            "Name": "Qty",
+            "Value": "[Qty]",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "b8835c9f-d715-4778-b5b0-ec5cbd44ed76",
+            "Name": "RecordId",
+            "Value": "[RecordId]",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "1adb4e47-de66-4029-ad76-1e21aac07a24",
+            "Name": "Title",
+            "Value": "[Title]",
+            "IsExpression": false,
+            "OrderIndex": 0
+          }
+        ],
+        "Metadata": {
+          "PAP_InternalIdentifier": "Api.UpdateEntity",
+          "EntityIdentifier": "02172e86-5fa5-522d-bd57-fe28695db98b",
+          "IsUidEnabled": "True"
+        }
+      },
+      {
+        "GlobalId": "fda2dc48-b098-4fa8-82e9-f272932c5c5a",
+        "ActionType": "JsonObject",
+        "OrderIndex": 1,
+        "IsDisabled": false,
+        "ActionParameters": [
+          {
+            "GlobalId": "4ee588f2-c4f6-45cb-a994-3df578596851",
+            "Name": "Fields",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "9bd05e19-8434-4f58-bf51-91fb74426a5f",
+            "Name": "Headers",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "7ec0ea42-5148-4bfe-87fe-abc9cba7fc52",
+            "Name": "HttpCode",
+            "Value": "200 OK",
+            "IsExpression": false,
+            "OrderIndex": 0
+          }
+        ],
+        "Metadata": {
+          "PAP_InternalIdentifier": "Api.Response"
+        }
+      }
+    ],
+    "OnErrorActions": []
+  }
+}

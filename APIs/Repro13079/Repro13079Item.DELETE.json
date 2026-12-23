@@ -1,0 +1,101 @@
+{
+  "Kind": "ApiEndpoint.Method",
+  "Format": 1,
+  "GlobalId": "6bafc5c3-3ecb-4d89-97be-2899f916b190",
+  "Name": "Repro13079Item",
+  "Model": {
+    "HttpMethod": "DELETE",
+    "UrlPath": "Repro13079Item",
+    "Description": "Deletes the provided Repro 13079 Item record",
+    "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
+    "NamespaceName": "Repro13079",
+    "IsEnabled": true,
+    "UseDetailedValidationResponse": false,
+    "IsDebug": false,
+    "Access": "JWT",
+    "Roles": [
+      "Admins",
+      "Citizen Developers",
+      "Low-Code Engineer",
+      "Managers"
+    ],
+    "OAuthValidateAudience": false,
+    "CrossDomainPolicy": "PortalAliasesOnly",
+    "CacheResponse": false,
+    "Metadata": {
+      "PAP_InternalIdentifier": "DELETE.02172e86-5fa5-522d-bd57-fe28695db98b"
+    },
+    "Inputs": [
+      {
+        "Name": "RecordId",
+        "InputType": "text",
+        "IsEnabled": true,
+        "Validators": [
+          {
+            "Type": "default-required",
+            "IsEnabled": false,
+            "Parameters": {
+              "Message": "RecordId is required."
+            },
+            "Metadata": {
+              "PAP_InternalIdentifier": "Api.InputField.RequiredValidator"
+            }
+          }
+        ]
+      }
+    ],
+    "Actions": [
+      {
+        "GlobalId": "6cd8b0ac-e377-42bd-b547-24564c5102ee",
+        "ActionType": "PlantAnApp.DeleteEntity.02172e86-5fa5-522d-bd57-fe28695db98b",
+        "OrderIndex": 0,
+        "IsDisabled": false,
+        "ActionParameters": [
+          {
+            "GlobalId": "c895f2f3-7e2c-4645-bf00-1e4e66706874",
+            "Name": "RecordId",
+            "Value": "[RecordId]",
+            "IsExpression": false,
+            "OrderIndex": 0
+          }
+        ],
+        "Metadata": {
+          "PAP_InternalIdentifier": "Api.DeleteEntity",
+          "EntityIdentifier": "02172e86-5fa5-522d-bd57-fe28695db98b",
+          "IsUidEnabled": "True"
+        }
+      },
+      {
+        "GlobalId": "d41adda1-da31-4871-bf11-fae7a203f9fe",
+        "ActionType": "JsonObject",
+        "OrderIndex": 1,
+        "IsDisabled": false,
+        "ActionParameters": [
+          {
+            "GlobalId": "be288d1c-3524-4f2d-afe4-092107708831",
+            "Name": "Fields",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "20dbd256-c014-40f9-8cbb-4c8d66be0a46",
+            "Name": "Headers",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "3cd521c8-e198-4973-b7d4-25ec97eb75f3",
+            "Name": "HttpCode",
+            "Value": "200 OK",
+            "IsExpression": false,
+            "OrderIndex": 0
+          }
+        ],
+        "Metadata": {
+          "PAP_InternalIdentifier": "Api.Response"
+        }
+      }
+    ],
+    "OnErrorActions": []
+  }
+}

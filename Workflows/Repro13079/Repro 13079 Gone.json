@@ -1,0 +1,51 @@
+{
+  "Kind": "AppBuilder.Workflow",
+  "Format": 1,
+  "GlobalId": "de3f10c4-9bf4-51fa-a146-68d8137cf22f",
+  "Name": "Repro 13079 Gone",
+  "Model": {
+    "Description": "Deleted in version two",
+    "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
+    "NamespaceName": "Repro13079",
+    "IsDebug": false,
+    "RestrictExecute": false,
+    "Permissions": [],
+    "Inputs": [],
+    "Outputs": [],
+    "Actions": [
+      {
+        "GlobalId": "3a29f2a2-0bb4-4a3a-8ad5-be47abcc70f0",
+        "ActionType": "ApplyTokens",
+        "Description": "Nothing",
+        "OrderIndex": 0,
+        "IsDisabled": false,
+        "DiagramUID": "Activity_0d2m03m",
+        "ActionParameters": [
+          {
+            "GlobalId": "31259928-a4d7-4041-a12a-9599f669c8c5",
+            "Name": "RecursionCount",
+            "Value": "1",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "d617d59a-2c4c-4379-a07c-b02532402c7d",
+            "Name": "Tokens",
+            "Value": [
+              {
+                "name": "X",
+                "value": "1"
+              }
+            ],
+            "IsExpression": false,
+            "OrderIndex": 0
+          }
+        ]
+      }
+    ],
+    "Diagram": {
+      "File": "Repro 13079 Gone.bpmn",
+      "Layout": "OneLine"
+    }
+  }
+}
