@@ -4,7 +4,7 @@
   "GlobalId": "aee4a78f-084a-5044-8d0e-7bb6982bb09e",
   "Name": "Repro 13079 Added",
   "Model": {
-    "Description": "Added in version two",
+    "Description": "Added in version two (moved on GitHub for QA 13079)",
     "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
     "NamespaceName": "Repro13079",
     "IsDebug": false,
