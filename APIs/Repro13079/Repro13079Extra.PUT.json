@@ -1,12 +1,12 @@
 {
   "Kind": "ApiEndpoint.Method",
   "Format": 1,
-  "GlobalId": "48aab5b8-ae61-4e60-8b10-e0062ee5844a",
-  "Name": "Repro13079Items",
+  "GlobalId": "efb8cfda-e772-4af7-84fb-36ce1b6f6792",
+  "Name": "Repro13079Extra",
   "Model": {
-    "HttpMethod": "GET",
-    "UrlPath": "Repro13079Items",
-    "Description": "Returns the information of all Repro 13079 Item records in JSON object format.",
+    "HttpMethod": "PUT",
+    "UrlPath": "Repro13079Extra",
+    "Description": "Updates the information of the provided Repro 13079 Extra record",
     "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
     "NamespaceName": "Repro13079",
     "IsEnabled": true,
@@ -23,19 +23,36 @@
     "CrossDomainPolicy": "PortalAliasesOnly",
     "CacheResponse": false,
     "Metadata": {
-      "PAP_InternalIdentifier": "READALL.02172e86-5fa5-522d-bd57-fe28695db98b"
+      "PAP_InternalIdentifier": "UPDATE.dce95349-ac72-5f56-9c3f-a382a5ad6e44"
     },
     "Inputs": [
       {
-        "Name": "RowLimit",
-        "InputType": "number",
+        "Name": "RecordId",
+        "InputType": "text",
         "IsEnabled": true,
         "Validators": [
           {
             "Type": "default-required",
             "IsEnabled": false,
             "Parameters": {
-              "Message": "RowLimit is required."
+              "Message": "RecordId is required."
+            },
+            "Metadata": {
+              "PAP_InternalIdentifier": "Api.InputField.RequiredValidator"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Code",
+        "InputType": "text",
+        "IsEnabled": true,
+        "Validators": [
+          {
+            "Type": "default-required",
+            "IsEnabled": false,
+            "Parameters": {
+              "Message": "Code is required."
             },
             "Metadata": {
               "PAP_InternalIdentifier": "Api.InputField.RequiredValidator"
@@ -46,59 +63,52 @@
     ],
     "Actions": [
       {
-        "GlobalId": "53a1fcaa-ebd5-4b9d-bc1e-033686e909b9",
-        "ActionType": "PlantAnApp.ReadAllEntity.02172e86-5fa5-522d-bd57-fe28695db98b",
+        "GlobalId": "4c208da7-0f2e-4470-930d-1869da2c110e",
+        "ActionType": "PlantAnApp.UpdateEntity.dce95349-ac72-5f56-9c3f-a382a5ad6e44",
         "OrderIndex": 0,
         "IsDisabled": false,
         "ActionParameters": [
           {
-            "GlobalId": "34ec540d-5592-4c81-bbaa-348801a624b2",
-            "Name": "OutputToken",
-            "Value": "Repro13079Items",
+            "GlobalId": "56f3fdf4-0862-45f3-8fc1-04f3fa0fe195",
+            "Name": "Code",
+            "Value": "[Code]",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "4264c454-d4a9-486a-a3ea-dee974f2acce",
-            "Name": "RowLimit",
-            "Value": "[RowLimit]",
+            "GlobalId": "a58ecb26-f1a4-4f1d-a319-fd43f336a341",
+            "Name": "RecordId",
+            "Value": "[RecordId]",
             "IsExpression": false,
             "OrderIndex": 0
           }
         ],
         "Metadata": {
-          "PAP_InternalIdentifier": "Api.ReadAllEntityRecords",
-          "EntityIdentifier": "02172e86-5fa5-522d-bd57-fe28695db98b",
+          "PAP_InternalIdentifier": "Api.UpdateEntity",
+          "EntityIdentifier": "dce95349-ac72-5f56-9c3f-a382a5ad6e44",
           "IsUidEnabled": "True"
         }
       },
       {
-        "GlobalId": "c5c2cbfb-4fd0-47cd-8532-dc326d8de9c3",
-        "ActionType": "RawResponse",
+        "GlobalId": "224d980c-9161-4b42-8481-ff0488f49330",
+        "ActionType": "JsonObject",
         "OrderIndex": 1,
         "IsDisabled": false,
         "ActionParameters": [
           {
-            "GlobalId": "fb80d8f3-da2c-43d5-8472-244430f88959",
-            "Name": "Content",
-            "Value": "{\"Repro13079Items\" : [Repro13079Items:json]}",
+            "GlobalId": "b3ad45c5-d7ec-4075-9104-5e03dc3747d6",
+            "Name": "Fields",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "e1eb8f61-4caa-456b-a0a4-62fa7bdeda64",
+            "GlobalId": "f61cb04c-6c25-4d6c-b53c-e4699d7c5cdb",
             "Name": "Headers",
-            "Value": [
-              {
-                "name": "Content-Type",
-                "value": "application/json"
-              }
-            ],
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "f054538e-0080-4c4d-8394-8444cb4c3c81",
+            "GlobalId": "8f7ccab1-ffdc-49d6-8081-b44669705eba",
             "Name": "HttpCode",
             "Value": "200 OK",
             "IsExpression": false,
@@ -106,7 +116,7 @@
           }
         ],
         "Metadata": {
-          "PAP_InternalIdentifier": "Api.RawResponse"
+          "PAP_InternalIdentifier": "Api.Response"
         }
       }
     ],
