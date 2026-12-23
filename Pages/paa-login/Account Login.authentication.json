@@ -1,0 +1,124 @@
+{
+  "Kind": "Module",
+  "Format": 1,
+  "GlobalId": "47944165-2776-4c82-8e4e-6e51ef65e6dd",
+  "Name": "Account Login",
+  "Model": {
+    "Type": "Authentication",
+    "Definition": "Account Login",
+    "Settings": {},
+    "Permissions": [
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "CONTENT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "CONTENT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "DELETE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "DELETE",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EXPORT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EXPORT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "IMPORT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "IMPORT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "MANAGE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "MANAGE",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "VIEW",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "VIEW",
+        "Role": "Content Managers",
+        "Allow": true
+      }
+    ],
+    "InheritViewPermissions": false,
+    "Placement": {
+      "Title": "Account Login",
+      "Pane": "DnnHiddenLogin",
+      "Order": 1,
+      "Container": "",
+      "DisplayTitle": true,
+      "DisplayPrint": false,
+      "DisplaySyndicate": false,
+      "Header": "",
+      "Footer": "",
+      "Alignment": "",
+      "Color": "",
+      "Border": "",
+      "CacheTime": 0,
+      "CacheMethod": "MemoryModuleCachingProvider",
+      "Visibility": "Maximized",
+      "Settings": {
+        "AllowIndex": "True"
+      }
+    }
+  }
+}

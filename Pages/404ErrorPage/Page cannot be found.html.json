@@ -1,0 +1,115 @@
+{
+  "Kind": "Module",
+  "Format": 1,
+  "GlobalId": "d5125bb9-cc08-407d-b91a-e7580df86e9c",
+  "Name": "Page cannot be found",
+  "Model": {
+    "Type": "DNN_HTML",
+    "Definition": "Text/HTML",
+    "Settings": {
+      "HtmlText_ReplaceTokens": "False",
+      "WorkflowID": "1"
+    },
+    "Permissions": [
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "CONTENT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "CONTENT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "DELETE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "DELETE",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EXPORT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EXPORT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "IMPORT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "IMPORT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "MANAGE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "MANAGE",
+        "Role": "Content Managers",
+        "Allow": true
+      }
+    ],
+    "InheritViewPermissions": true,
+    "Placement": {
+      "Title": "Page cannot be found",
+      "Pane": "ContentPane",
+      "Order": 1,
+      "Container": "",
+      "DisplayTitle": true,
+      "DisplayPrint": false,
+      "DisplaySyndicate": false,
+      "Header": "",
+      "Footer": "",
+      "Alignment": "",
+      "Color": "",
+      "Border": "",
+      "CacheTime": 1200,
+      "CacheMethod": "MemoryModuleCachingProvider",
+      "Visibility": "Maximized",
+      "Settings": {
+        "hideadminborder": "False"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "Kind": "AppBuilder.Settings",
+  "Format": 1,
+  "GlobalId": "1aa61bce-259c-4fbc-823a-7777739613a1",
+  "Name": "invs-versioning200",
+  "Model": {
+    "ResetPasswordPage": "5f52e726-31d5-43ae-aacc-f313f1d8c5e6",
+    "Logo": "logo.png"
+  },
+  "Versioning": {
+    "VersionId": "2.0",
+    "LastFullAppExportVersionId": "2.0"
+  }
+}

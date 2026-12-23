@@ -1,0 +1,112 @@
+{
+  "Kind": "Module",
+  "Format": 1,
+  "GlobalId": "f945ce56-ea2d-4f0d-9760-1b5a9af561f0",
+  "Name": "Login Form",
+  "Model": {
+    "Type": "Action Form",
+    "Definition": "avt.Action Form",
+    "Settings": {},
+    "Permissions": [
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "CONTENT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "CONTENT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "DELETE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "DELETE",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EXPORT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EXPORT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "IMPORT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "IMPORT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "MANAGE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "MANAGE",
+        "Role": "Content Managers",
+        "Allow": true
+      }
+    ],
+    "InheritViewPermissions": true,
+    "Placement": {
+      "Title": "Login Form",
+      "Pane": "ContentPaneCenter",
+      "Order": 1,
+      "Container": "",
+      "DisplayTitle": true,
+      "DisplayPrint": false,
+      "DisplaySyndicate": false,
+      "Header": "",
+      "Footer": "",
+      "Alignment": "",
+      "Color": "",
+      "Border": "",
+      "CacheTime": 0,
+      "CacheMethod": "",
+      "Visibility": "Maximized",
+      "Settings": {}
+    },
+    "ContentText": "<ActionForm>\r\n  <Fields>\r\n    <Field>\r\n      <Title><![CDATA[Email]]></Title>\r\n      <ShortDesc><![CDATA[]]></ShortDesc>\r\n      <CustomAttributesJson><![CDATA[[]]]></CustomAttributesJson>\r\n      <MetadataJson><![CDATA[{}]]></MetadataJson>\r\n      <IsEnabled>True</IsEnabled>\r\n      <OverrideName />\r\n      <Name>Email</Name>\r\n      <HelpText><![CDATA[]]></HelpText>\r\n      <ShowCondition><![CDATA[]]></ShowCondition>\r\n      <ValidationCondition><![CDATA[]]></ValidationCondition>\r\n      <BindShow><![CDATA[]]></BindShow>\r\n      <BindEnable><![CDATA[]]></BindEnable>\r\n      <BindPreserveLayout><![CDATA[False]]></BindPreserveLayout>\r\n      <BindValue><![CDATA[]]></BindValue>\r\n      <BindOnChange><![CDATA[]]></BindOnChange>\r\n      <InputType>open-username</InputType>\r\n      <InputData>{\"Value\":\"\",\"SaveToReport\":false}</InputData>\r\n      <IsRequired>True</IsRequired>\r\n      <IsActive>True</IsActive>\r\n      <EnableCondition />\r\n      <CssClass><![CDATA[]]></CssClass>\r\n      <CssStyles><![CDATA[]]></CssStyles>\r\n      <LabelCssClass><![CDATA[]]></LabelCssClass>\r\n      <LabelCssStyles><![CDATA[]]></LabelCssStyles>\r\n      <CustomValidator1 />\r\n      <CustomValidator2 />\r\n      <ValidationGroup />\r\n      <GroupValidator />\r\n      <DisableAutocomplete>False</DisableAutocomplete>\r\n      <ViewOrder>0</ViewOrder>\r\n      <RowIndex>0</RowIndex>\r\n      <ColSpan>12</ColSpan>\r\n      <ColOffset>0</ColOffset>\r\n    </Field>\r\n    <Field>\r\n      <Title><![CDATA[Password]]></Title>\r\n      <ShortDesc><![CDATA[]]></ShortDesc>\r\n      <CustomAttributesJson><![CDATA[[]]]></CustomAttributesJson>\r\n      <MetadataJson><![CDATA[{}]]></MetadataJson>\r\n      <IsEnabled>True</IsEnabled>\r\n      <OverrideName />\r\n      <Name>Password</Name>\r\n      <HelpText><![CDATA[]]></HelpText>\r\n      <ShowCondition><![CDATA[]]></ShowCondition>\r\n      <ValidationCondition><![CDATA[]]></ValidationCondition>\r\n      <BindShow><![CDATA[]]></BindShow>\r\n      <BindEnable><![CDATA[]]></BindEnable>\r\n      <BindPreserveLayout><![CDATA[False]]></BindPreserveLayout>\r\n      <BindValue><![CDATA[]]></BindValue>\r\n      <BindOnChange><![CDATA[]]></BindOnChange>\r\n      <InputType>open-password</InputType>\r\n      <InputData>{\"Value\":\"\",\"ConfirmationOf\":{\"Expression\":\"\",\"Value\":\"\",\"IsExpression\":false},\"ShowHidePassword\":false,\"SaveToReport\":false}</InputData>\r\n      <IsRequired>True</IsRequired>\r\n      <IsActive>True</IsActive>\r\n      <EnableCondition />\r\n      <CssClass><![CDATA[]]></CssClass>\r\n      <CssStyles><![CDATA[]]></CssStyles>\r\n      <LabelCssClass><![CDATA[]]></LabelCssClass>\r\n      <LabelCssStyles><![CDATA[]]></LabelCssStyles>\r\n      <CustomValidator1 />\r\n      <CustomValidator2 />\r\n      <ValidationGroup />\r\n      <GroupValidator />\r\n      <DisableAutocomplete>False</DisableAutocomplete>\r\n      <ViewOrder>1</ViewOrder>\r\n      <RowIndex>1</RowIndex>\r\n      <ColSpan>12</ColSpan>\r\n      <ColOffset>0</ColOffset>\r\n    </Field>\r\n    <Field>\r\n      <Title><![CDATA[Login]]></Title>\r\n      <ShortDesc><![CDATA[]]></ShortDesc>\r\n      <CustomAttributesJson><![CDATA[[]]]></CustomAttributesJson>\r\n      <MetadataJson><![CDATA[{}]]></MetadataJson>\r\n      <IsEnabled>True</IsEnabled>\r\n      <OverrideName />\r\n      <Name>Login</Name>\r\n      <HelpText><![CDATA[]]></HelpText>\r\n      <ShowCondition><![CDATA[]]></ShowCondition>\r\n      <ValidationCondition><![CDATA[]]></ValidationCondition>\r\n      <BindShow><![CDATA[]]></BindShow>\r\n      <BindEnable><![CDATA[]]></BindEnable>\r\n      <BindPreserveLayout><![CDATA[False]]></BindPreserveLayout>\r\n      <BindValue><![CDATA[]]></BindValue>\r\n      <BindOnChange><![CDATA[]]></BindOnChange>\r\n      <InputType>button</InputType>\r\n      <InputData>{\"CausesValidation\":true,\"IsDefaultButton\":true,\"ButtonSize\":{\"Expression\":\"\",\"Value\":\"btn-normal\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonType\":{\"Expression\":\"\",\"Value\":\"btn-primary\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonAlign\":{\"Expression\":\"\",\"Value\":\"center\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonIcon\":\"fa-sign-in-alt\",\"ButtonExecutingActionMessage\":{\"Expression\":\"\",\"Value\":\"\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonWaitingMessage\":\"Please wait...\",\"ConnectedForms\":\"\",\"Actions\":[]}</InputData>\r\n      <IsRequired>False</IsRequired>\r\n      <IsActive>True</IsActive>\r\n      <EnableCondition />\r\n      <CssClass><![CDATA[]]></CssClass>\r\n      <CssStyles><![CDATA[text-transform: none; background: #00E69B !important; color: #004A32; font-weight: 700; border-radius: 4px ; box-shadow: none; border: 1.5px  #00E69B solid; font-family: 'Mulish'; margin-top: 25px;]]></CssStyles>\r\n      <LabelCssClass><![CDATA[]]></LabelCssClass>\r\n      <LabelCssStyles><![CDATA[]]></LabelCssStyles>\r\n      <CustomValidator1 />\r\n      <CustomValidator2 />\r\n      <ValidationGroup />\r\n      <GroupValidator />\r\n      <DisableAutocomplete>False</DisableAutocomplete>\r\n      <ViewOrder>2</ViewOrder>\r\n      <RowIndex>2</RowIndex>\r\n      <ColSpan>12</ColSpan>\r\n      <ColOffset>0</ColOffset>\r\n    </Field>\r\n    <Field>\r\n      <Title><![CDATA[Forgot Password?]]></Title>\r\n      <ShortDesc><![CDATA[]]></ShortDesc>\r\n      <CustomAttributesJson><![CDATA[[]]]></CustomAttributesJson>\r\n      <MetadataJson><![CDATA[{}]]></MetadataJson>\r\n      <IsEnabled>True</IsEnabled>\r\n      <OverrideName />\r\n      <Name>ForgotPassword</Name>\r\n      <HelpText><![CDATA[]]></HelpText>\r\n      <ShowCondition><![CDATA[]]></ShowCondition>\r\n      <ValidationCondition><![CDATA[]]></ValidationCondition>\r\n      <BindShow><![CDATA[]]></BindShow>\r\n      <BindEnable><![CDATA[]]></BindEnable>\r\n      <BindPreserveLayout><![CDATA[False]]></BindPreserveLayout>\r\n      <BindValue><![CDATA[]]></BindValue>\r\n      <BindOnChange><![CDATA[]]></BindOnChange>\r\n      <InputType>button</InputType>\r\n      <InputData>{\"CausesValidation\":false,\"IsDefaultButton\":false,\"ButtonSize\":{\"Expression\":\"\",\"Value\":\"btn-sm\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonType\":{\"Expression\":\"\",\"Value\":\"btn-link\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonAlign\":{\"Expression\":\"\",\"Value\":\"center\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonIcon\":\"\",\"ButtonExecutingActionMessage\":{\"Expression\":\"\",\"Value\":\"localize\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonWaitingMessage\":\"Please wait...\",\"ConnectedForms\":\"\",\"Actions\":[]}</InputData>\r\n      <IsRequired>False</IsRequired>\r\n      <IsActive>True</IsActive>\r\n      <EnableCondition />\r\n      <CssClass><![CDATA[]]></CssClass>\r\n      <CssStyles><![CDATA[text-transform: none; font-weight: 700; border-radius: 4px ; box-shadow: none; font-family: 'Mulish';]]></CssStyles>\r\n      <LabelCssClass><![CDATA[]]></LabelCssClass>\r\n      <LabelCssStyles><![CDATA[]]></LabelCssStyles>\r\n      <CustomValidator1 />\r\n      <CustomValidator2 />\r\n      <ValidationGroup />\r\n      <GroupValidator />\r\n      <DisableAutocomplete>False</DisableAutocomplete>\r\n      <ViewOrder>3</ViewOrder>\r\n      <RowIndex>3</RowIndex>\r\n      <ColSpan>12</ColSpan>\r\n      <ColOffset>0</ColOffset>\r\n    </Field>\r\n    <Field>\r\n      <Title><![CDATA[Don't have an account? Register here...]]></Title>\r\n      <ShortDesc><![CDATA[]]></ShortDesc>\r\n      <CustomAttributesJson><![CDATA[[]]]></CustomAttributesJson>\r\n      <MetadataJson><![CDATA[{}]]></MetadataJson>\r\n      <IsEnabled>True</IsEnabled>\r\n      <OverrideName />\r\n      <Name>DonthaveanaccountRegisterhere</Name>\r\n      <HelpText><![CDATA[]]></HelpText>\r\n      <ShowCondition><![CDATA[]]></ShowCondition>\r\n      <ValidationCondition><![CDATA[]]></ValidationCondition>\r\n      <BindShow><![CDATA[]]></BindShow>\r\n      <BindEnable><![CDATA[]]></BindEnable>\r\n      <BindPreserveLayout><![CDATA[False]]></BindPreserveLayout>\r\n      <BindValue><![CDATA[]]></BindValue>\r\n      <BindOnChange><![CDATA[]]></BindOnChange>\r\n      <InputType>button</InputType>\r\n      <InputData>{\"CausesValidation\":false,\"IsDefaultButton\":false,\"ButtonSize\":{\"Expression\":\"\",\"Value\":\"btn-sm\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonType\":{\"Expression\":\"\",\"Value\":\"btn-link\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonAlign\":{\"Expression\":\"\",\"Value\":\"center\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonIcon\":\"\",\"ButtonExecutingActionMessage\":{\"Expression\":\"\",\"Value\":\"localize\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonWaitingMessage\":\"Please wait...\",\"ConnectedForms\":\"\",\"Actions\":[]}</InputData>\r\n      <IsRequired>False</IsRequired>\r\n      <IsActive>True</IsActive>\r\n      <EnableCondition />\r\n      <CssClass><![CDATA[]]></CssClass>\r\n      <CssStyles><![CDATA[text-transform: none; font-weight: 700; border-radius: 4px ; box-shadow: none; font-family: 'Mulish';]]></CssStyles>\r\n      <LabelCssClass><![CDATA[]]></LabelCssClass>\r\n      <LabelCssStyles><![CDATA[]]></LabelCssStyles>\r\n      <CustomValidator1 />\r\n      <CustomValidator2 />\r\n      <ValidationGroup />\r\n      <GroupValidator />\r\n      <DisableAutocomplete>False</DisableAutocomplete>\r\n      <ViewOrder>4</ViewOrder>\r\n      <RowIndex>4</RowIndex>\r\n      <ColSpan>12</ColSpan>\r\n      <ColOffset>0</ColOffset>\r\n    </Field>\r\n  </Fields>\r\n  <Settings>\r\n    <Title>Login Form</Title>\r\n    <CssName>login-form</CssName>\r\n    <FrontEndTemplate>&lt;div&gt;&lt;span&gt;&lt;a href=\"[FormUrl]\"&gt;Click here to change.&lt;/a&gt;&lt;/span&gt;&lt;/div&gt;</FrontEndTemplate>\r\n    <HasCustomLayout>False</HasCustomLayout>\r\n    <ShowLoading>False</ShowLoading>\r\n    <LoadingBarsColor>#00c0ef</LoadingBarsColor>\r\n    <LoadingBackgroundColor>#fff</LoadingBackgroundColor>\r\n    <LoadingText />\r\n    <TabsProLoading>False</TabsProLoading>\r\n    <LayoutHtml><![CDATA[&lt;div style=&quot;width: 40%; float: left; margin: 0px 20px 0px 0px;&quot;&gt;[Fields:NewField]&lt;/div&gt;\r\n&lt;div style=&quot;width: 40%; float: left; margin: 0px 20px 0px 0px;&quot;&gt;[Fields:NewField]&lt;/div&gt;\r\n&lt;div style=&quot;clear: both;&quot;&gt;&lt;/div&gt;]]></LayoutHtml>\r\n    <LabelAlign>top</LabelAlign>\r\n    <LabelWidth>3</LabelWidth>\r\n    <FieldSpacing>normal</FieldSpacing>\r\n    <OpenFormMode>Always</OpenFormMode>\r\n    <FormTemplate>bootstrap5</FormTemplate>\r\n    <IsDebug>False</IsDebug>\r\n    <EnableReports>False</EnableReports>\r\n    <ClientSideValidation>True</ClientSideValidation>\r\n    <RequiredFieldAllowsWhiteSpace>False</RequiredFieldAllowsWhiteSpace>\r\n    <OnFocusoutValidation>False</OnFocusoutValidation>\r\n    <ShowTooltips>False</ShowTooltips>\r\n    <ShowTooltipTitle>True</ShowTooltipTitle>\r\n    <ShowFormCondition />\r\n    <InitJs><![CDATA[]]></InitJs>\r\n    <PopupWidth>400</PopupWidth>\r\n    <WidthCoordinate>px</WidthCoordinate>\r\n    <PopupHeight>300</PopupHeight>\r\n    <SubmitHiddenFields>False</SubmitHiddenFields>\r\n    <CacheFormInit>False</CacheFormInit>\r\n    <IncludeFontAwesome>True</IncludeFontAwesome>\r\n    <FloatingLabels>False</FloatingLabels>\r\n    <EnableEmbed>False</EnableEmbed>\r\n    <AngularnoConflict>True</AngularnoConflict>\r\n    <TextColor />\r\n    <Padding>0</Padding>\r\n    <PopupName />\r\n    <RootClasses />\r\n    <RevisionNumber>9</RevisionNumber>\r\n    <RevisionLastChangedBy>system@SelfReg9EFF2134479344D.tryplantanapp.com</RevisionLastChangedBy>\r\n    <RevisionLastChangedDate>2025-10-20T08:29:34.1756218+00:00</RevisionLastChangedDate>\r\n  </Settings>\r\n  <Actions xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\r\n    <ActionInfo>\r\n      <ModuleId>0</ModuleId>\r\n      <EventName>pageload</EventName>\r\n      <Metadata />\r\n      <OrderIndex>0</OrderIndex>\r\n      <ActionType>RedirectToUrl</ActionType>\r\n      <Description>force /login in url</Description>\r\n      <ActionData>{\"Url\":\"/login?returnurl=[QueryString:returnurl]\",\"EscapeUrl\":true,\"OpenInPopup\":false,\"PopupTitle\":null,\"OpenInNewTab\":false,\"ForceDownload\":false}</ActionData>\r\n      <Condition>![HasRole:Administrators] &amp;&amp; [Url:Relative].Contains(\"/pap-login\")</Condition>\r\n      <IsDeleted>false</IsDeleted>\r\n    </ActionInfo>\r\n    <ActionInfo>\r\n      <ModuleId>0</ModuleId>\r\n      <EventName>pageload</EventName>\r\n      <Metadata />\r\n      <OrderIndex>1</OrderIndex>\r\n      <ActionType>RedirectToUrl</ActionType>\r\n      <Description>for logged in users - if not returnurl querystring is there</Description>\r\n      <ActionData>{\"Url\":\"/\",\"EscapeUrl\":true,\"OpenInPopup\":false,\"PopupTitle\":null,\"OpenInNewTab\":false,\"ForceDownload\":false}</ActionData>\r\n      <Condition>[User:UserId] &gt; 0 &amp;&amp; ![HasRole:Administrators] &amp;&amp; ![HasRole:Low-Code Engineer] &amp;&amp; ![HasRole:Citizen Developers] &amp;&amp; [QueryString:returnurl] == \"\"</Condition>\r\n      <IsDeleted>false</IsDeleted>\r\n    </ActionInfo>\r\n    <ActionInfo>\r\n      <ModuleId>0</ModuleId>\r\n      <EventName>pageload</EventName>\r\n      <Metadata />\r\n      <OrderIndex>2</OrderIndex>\r\n      <ActionType>RedirectToUrl</ActionType>\r\n      <Description>for logged in users - if returnurl querystring is there</Description>\r\n      <ActionData>{\"Url\":\"[QueryString:returnurl]\",\"EscapeUrl\":false,\"OpenInPopup\":false,\"PopupTitle\":null,\"OpenInNewTab\":false,\"ForceDownload\":false}</ActionData>\r\n      <Condition>[User:UserId] &gt; 0 &amp;&amp; ![HasRole:Administrators] &amp;&amp; [QueryString:returnurl] != \"\"</Condition>\r\n      <IsDeleted>false</IsDeleted>\r\n    </ActionInfo>\r\n    <ActionInfo>\r\n      <ModuleId>361</ModuleId>\r\n      <FieldName>Login</FieldName>\r\n      <EventName>click</EventName>\r\n      <Metadata />\r\n      <OrderIndex>0</OrderIndex>\r\n      <ActionType>UserManagement_UserLogin</ActionType>\r\n      <ActionData>{\"UsernameField\":{\"IsExpression\":false,\"Expression\":\"\",\"Value\":\"Email\"},\"PasswordField\":{\"IsExpression\":false,\"Expression\":\"\",\"Value\":\"Password\"},\"TryEmailAsUsername\":false}</ActionData>\r\n      <IsDeleted>false</IsDeleted>\r\n    </ActionInfo>\r\n    <ActionInfo>\r\n      <ModuleId>361</ModuleId>\r\n      <FieldName>Login</FieldName>\r\n      <EventName>click</EventName>\r\n      <Metadata />\r\n      <OrderIndex>1</OrderIndex>\r\n      <ActionType>RedirectToUrl</ActionType>\r\n      <ActionData>{\"Url\":\"/\",\"EscapeUrl\":false,\"OpenInPopup\":false,\"PopupTitle\":null,\"OpenInNewTab\":false,\"ForceDownload\":false}</ActionData>\r\n      <Condition>[QueryString:returnurl] == \"\"</Condition>\r\n      <IsDeleted>false</IsDeleted>\r\n    </ActionInfo>\r\n    <ActionInfo>\r\n      <ModuleId>361</ModuleId>\r\n      <FieldName>Login</FieldName>\r\n      <EventName>click</EventName>\r\n      <Metadata />\r\n      <OrderIndex>2</OrderIndex>\r\n      <ActionType>RedirectToUrl</ActionType>\r\n      <Description>follow returnUrl querystring</Description>\r\n      <ActionData>{\"Url\":\"[QueryString:returnurl]\",\"EscapeUrl\":false,\"OpenInPopup\":false,\"PopupTitle\":null,\"OpenInNewTab\":false,\"ForceDownload\":false}</ActionData>\r\n      <Condition>[QueryString:returnurl] != \"\"</Condition>\r\n      <IsDeleted>false</IsDeleted>\r\n    </ActionInfo>\r\n    <ActionInfo>\r\n      <ModuleId>361</ModuleId>\r\n      <FieldName>ForgotPassword</FieldName>\r\n      <EventName>click</EventName>\r\n      <Metadata />\r\n      <OrderIndex>0</OrderIndex>\r\n      <ActionType>RedirectToUrl</ActionType>\r\n      <ActionData>{\"Url\":\"/forgot-password\",\"EscapeUrl\":false,\"OpenInPopup\":false,\"PopupTitle\":null,\"OpenInNewTab\":false,\"ForceDownload\":false}</ActionData>\r\n      <IsDeleted>false</IsDeleted>\r\n    </ActionInfo>\r\n    <ActionInfo>\r\n      <ModuleId>361</ModuleId>\r\n      <FieldName>DonthaveanaccountRegisterhere</FieldName>\r\n      <EventName>click</EventName>\r\n      <Metadata />\r\n      <OrderIndex>0</OrderIndex>\r\n      <ActionType>RedirectToUrl</ActionType>\r\n      <ActionData>{\"Url\":\"/registration\",\"EscapeUrl\":false,\"OpenInPopup\":false,\"PopupTitle\":null,\"OpenInNewTab\":false,\"ForceDownload\":false}</ActionData>\r\n      <IsDeleted>false</IsDeleted>\r\n    </ActionInfo>\r\n  </Actions>\r\n</ActionForm>",
+    "ContentVersion": "06.00.39.00"
+  }
+}

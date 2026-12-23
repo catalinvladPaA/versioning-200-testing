@@ -1,0 +1,124 @@
+{
+  "Kind": "Module",
+  "Format": 1,
+  "GlobalId": "79384ad0-03f1-4de3-9534-a5d66a1c51cf",
+  "Name": "Getting Started with Plant an App",
+  "Model": {
+    "Type": "Action Form",
+    "Definition": "avt.Action Form",
+    "Settings": {},
+    "Permissions": [
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "CONTENT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "CONTENT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "DELETE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "DELETE",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Citizen Developers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Low-Code Engineer",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EXPORT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EXPORT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "IMPORT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "IMPORT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "MANAGE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "MANAGE",
+        "Role": "Content Managers",
+        "Allow": true
+      }
+    ],
+    "InheritViewPermissions": true,
+    "Placement": {
+      "Title": "Getting Started with Plant an App",
+      "Pane": "ContentPane",
+      "Order": 1,
+      "Container": "",
+      "DisplayTitle": true,
+      "DisplayPrint": false,
+      "DisplaySyndicate": false,
+      "Header": "",
+      "Footer": "",
+      "Alignment": "",
+      "Color": "",
+      "Border": "",
+      "CacheTime": 0,
+      "CacheMethod": "",
+      "Visibility": "Maximized",
+      "Settings": {}
+    },
+    "ContentText": "<ActionForm>\r\n  <Fields>\r\n    <Field>\r\n      <Title><![CDATA[Part 1]]></Title>\r\n      <ShortDesc><![CDATA[]]></ShortDesc>\r\n      <CustomAttributesJson><![CDATA[[]]]></CustomAttributesJson>\r\n      <MetadataJson><![CDATA[{}]]></MetadataJson>\r\n      <IsEnabled>True</IsEnabled>\r\n      <OverrideName />\r\n      <Name>Part1</Name>\r\n      <HelpText><![CDATA[]]></HelpText>\r\n      <ShowCondition><![CDATA[[Get:Variation] == 5 || [Get:Variation] == 0]]></ShowCondition>\r\n      <ValidationCondition><![CDATA[]]></ValidationCondition>\r\n      <BindShow><![CDATA[]]></BindShow>\r\n      <BindEnable><![CDATA[]]></BindEnable>\r\n      <BindPreserveLayout><![CDATA[False]]></BindPreserveLayout>\r\n      <BindValue><![CDATA[]]></BindValue>\r\n      <BindOnChange><![CDATA[]]></BindOnChange>\r\n      <InputType>static-text</InputType>\r\n      <InputData>{\"Value\":\"\\u003cdiv class=\\\"container my-5\\\"\\u003e\\n\\n  \\u003c!-- Page Header --\\u003e\\n  \\u003cdiv class=\\\"text-center mb-5\\\"\\u003e\\n    \\u003ch1 class=\\\"fw-bold\\\"\\u003eWelcome to \\\"[Portal:PortalName]\\\"\\u003c/h1\\u003e\\n    \\u003cp class=\\\"lead text-muted\\\"\\u003e\\n      Thank you for choosing Plant an App and investing your time to explore the platform. \\n      Use the information on this page to get started quickly and confidently!\\n    \\u003c/p\\u003e\\n  \\u003c/div\\u003e\\n\\n  \\u003c!-- Getting Help --\\u003e\\n  \\u003cdiv class=\\\"card border-primary shadow-sm mb-5\\\"\\u003e\\n    \\u003cdiv class=\\\"card-body\\\"\\u003e\\n      \\u003ch3 class=\\\"card-title text-primary mb-3\\\"\\u003e❓ Getting Help \\u0026amp; Learning More\\u003c/h3\\u003e\\n      \\u003cp\\u003e\\n        \\u003cstrong\\u003eStart Here:\\u003c/strong\\u003e The \\n        \\u003ca href=\\\"https://learn.plantanapp.com/docs/current/general/welcome\\\" target=\\\"paawelcome\\\" class=\\\"fw-bold text-decoration-none\\\"\\u003eWelcome page\\u003c/a\\u003e \\n        in the documentation is the best first step in your Plant an App journey. It gathers key resources, guides, and community links to help you succeed. \\n      \\u003c/p\\u003e\\n      \\u003cp class=\\\"mb-0\\\"\\u003eVisit it to explore documentation, training, support, and ways to connect with the community.\\u003c/p\\u003e\\n    \\u003c/div\\u003e\\n  \\u003c/div\\u003e\\n\\n  \\u003c!-- Config Section --\\u003e\\n  \\u003cdiv class=\\\"card shadow-sm mb-5\\\"\\u003e\\n    \\u003cdiv class=\\\"card-body\\\"\\u003e\\n      \\u003ch3 class=\\\"card-title mb-3\\\"\\u003e⚙️ How to Configure Your Application\\u003c/h3\\u003e\\n      \\u003cp\\u003e\\n        The \\u003cstrong\\u003eConfiguration\\u003c/strong\\u003e option in the top menu above is your gateway into the Plant an App environment, where most app configuration takes place.\\n      \\u003c/p\\u003e\\n    \\u003c/div\\u003e\\n  \\u003c/div\\u003e\\n\\n  \\u003c!-- About Home Page - critical warning --\\u003e\\n  \\u003cdiv class=\\\"alert alert-warning fw-bold shadow-sm mb-4\\\" role=\\\"alert\\\"\\u003e\\n    ⚠️ Do not delete this Home page! Instead, edit and customize it to suit your needs.\\n  \\u003c/div\\u003e\\n\\n  \\u003cdiv class=\\\"card shadow-sm mb-5\\\"\\u003e\\n    \\u003cdiv class=\\\"card-body\\\"\\u003e\\n      \\u003ch3 class=\\\"card-title mb-3\\\"\\u003e⌂ About This Home Page\\u003c/h3\\u003e\\n      \\u003cp\\u003e\\n        The Home page was created automatically and serves as the default landing page for your Plant an App instance.\\n      \\u003c/p\\u003e\\n      \\u003cp\\u003e\\n        This starter content is here to help you begin configuring your app. As you get comfortable, \\u003ci\\u003eclear this home page and add your own content\\u003c/i\\u003e. This page will then be what your end users see when they log in.\\n      \\u003c/p\\u003e\\n      \\u003cp class=\\\"mb-0\\\"\\u003e\\n        When you\\u0027re ready, use the \\u003cem\\u003eClear this Home Page\\u003c/em\\u003e button below, then begin adding your custom information and features.\\n      \\u003c/p\\u003e\\n    \\u003c/div\\u003e\\n  \\u003c/div\\u003e\\n\\n\\u003c/div\\u003e\",\"Align\":{\"Expression\":\"\",\"Value\":\"left\",\"IsExpression\":false,\"Parameters\":{}},\"SaveToReport\":false}</InputData>\r\n      <IsRequired>False</IsRequired>\r\n      <IsActive>True</IsActive>\r\n      <EnableCondition />\r\n      <CssClass><![CDATA[]]></CssClass>\r\n      <CssStyles><![CDATA[]]></CssStyles>\r\n      <LabelCssClass><![CDATA[]]></LabelCssClass>\r\n      <LabelCssStyles><![CDATA[]]></LabelCssStyles>\r\n      <CustomValidator1 />\r\n      <CustomValidator2 />\r\n      <ValidationGroup />\r\n      <GroupValidator />\r\n      <DisableAutocomplete>False</DisableAutocomplete>\r\n      <ViewOrder>0</ViewOrder>\r\n      <RowIndex>0</RowIndex>\r\n      <ColSpan>6</ColSpan>\r\n      <ColOffset>3</ColOffset>\r\n    </Field>\r\n    <Field>\r\n      <Title><![CDATA[Clear this Home Page]]></Title>\r\n      <ShortDesc><![CDATA[Ready to replace this content with your own?]]></ShortDesc>\r\n      <CustomAttributesJson><![CDATA[[]]]></CustomAttributesJson>\r\n      <MetadataJson><![CDATA[{}]]></MetadataJson>\r\n      <IsEnabled>True</IsEnabled>\r\n      <OverrideName />\r\n      <Name>ClearthisHomePage</Name>\r\n      <HelpText><![CDATA[]]></HelpText>\r\n      <ShowCondition><![CDATA[]]></ShowCondition>\r\n      <ValidationCondition><![CDATA[]]></ValidationCondition>\r\n      <BindShow><![CDATA[]]></BindShow>\r\n      <BindEnable><![CDATA[]]></BindEnable>\r\n      <BindPreserveLayout><![CDATA[False]]></BindPreserveLayout>\r\n      <BindValue><![CDATA[]]></BindValue>\r\n      <BindOnChange><![CDATA[if (!confirm('Are you sure you want clear this home page? Click OK to permanently remove the starter content, or Cancel to keep it for now.')) return false;]]></BindOnChange>\r\n      <InputType>button</InputType>\r\n      <InputData>{\"CausesValidation\":true,\"IsDefaultButton\":true,\"ButtonSize\":{\"Expression\":\"\",\"Value\":\"btn-normal\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonType\":{\"Expression\":\"\",\"Value\":\"btn-primary\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonAlign\":{\"Expression\":\"\",\"Value\":\"block\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonIcon\":\"\",\"ButtonExecutingActionMessage\":{\"Expression\":\"\",\"Value\":\"localize\",\"IsExpression\":false,\"Parameters\":{}},\"ButtonWaitingMessage\":\"Please wait...\",\"ConnectedForms\":\"\",\"Actions\":[]}</InputData>\r\n      <IsRequired>False</IsRequired>\r\n      <IsActive>True</IsActive>\r\n      <EnableCondition />\r\n      <CssClass><![CDATA[]]></CssClass>\r\n      <CssStyles><![CDATA[]]></CssStyles>\r\n      <LabelCssClass><![CDATA[]]></LabelCssClass>\r\n      <LabelCssStyles><![CDATA[]]></LabelCssStyles>\r\n      <CustomValidator1 />\r\n      <CustomValidator2 />\r\n      <ValidationGroup />\r\n      <GroupValidator />\r\n      <DisableAutocomplete>False</DisableAutocomplete>\r\n      <ViewOrder>1</ViewOrder>\r\n      <RowIndex>1</RowIndex>\r\n      <ColSpan>2</ColSpan>\r\n      <ColOffset>5</ColOffset>\r\n    </Field>\r\n    <Field>\r\n      <Title><![CDATA[Part 2]]></Title>\r\n      <ShortDesc><![CDATA[]]></ShortDesc>\r\n      <CustomAttributesJson><![CDATA[[]]]></CustomAttributesJson>\r\n      <MetadataJson><![CDATA[{}]]></MetadataJson>\r\n      <IsEnabled>True</IsEnabled>\r\n      <OverrideName />\r\n      <Name>Part2</Name>\r\n      <HelpText><![CDATA[]]></HelpText>\r\n      <ShowCondition><![CDATA[]]></ShowCondition>\r\n      <ValidationCondition><![CDATA[]]></ValidationCondition>\r\n      <BindShow><![CDATA[]]></BindShow>\r\n      <BindEnable><![CDATA[]]></BindEnable>\r\n      <BindPreserveLayout><![CDATA[False]]></BindPreserveLayout>\r\n      <BindValue><![CDATA[]]></BindValue>\r\n      <BindOnChange><![CDATA[]]></BindOnChange>\r\n      <InputType>static-text</InputType>\r\n      <InputData>{\"Value\":\"\\u003cdiv class=\\\"container my-5\\\"\\u003e\\n  \\u003c!-- Visibility --\\u003e\\n  \\u003cdiv class=\\\"card border-primary shadow-sm mb-5\\\"\\u003e\\n    \\u003cdiv class=\\\"card-body\\\"\\u003e\\n      \\u003ch3 class=\\\"card-title text-primary mb-3\\\"\\u003e❓ Who Can See This Page?\\u003c/h3\\u003e\\n      \\u003cp class=\\\"mb-0\\\"\\u003e\\n        By default, the Home page is \\u003cem\\u003evisible only to logged-in users\\u003c/em\\u003e. To make it public, update its \\u003cstrong\\u003epage permissions\\u003c/strong\\u003e to include all users.\\n      \\u003c/p\\u003e\\n    \\u003c/div\\u003e\\n  \\u003c/div\\u003e\\n\\n  \\u003c!-- Gear Icon --\\u003e\\n  \\u003cdiv class=\\\"card shadow-sm mb-5\\\"\\u003e\\n    \\u003cdiv class=\\\"card-body\\\"\\u003e\\n      \\u003ch3 class=\\\"card-title mb-3\\\"\\u003e⚡ Using the Gear Icon\\u003c/h3\\u003e\\n      \\u003cp\\u003e\\n        In the lower right corner, the \\u003cstrong\\u003egear icon\\u003c/strong\\u003e gives quick access to important features:\\n      \\u003c/p\\u003e\\n      \\u003cul class=\\\"list-group list-group-flush\\\"\\u003e\\n        \\u003cli class=\\\"list-group-item\\\"\\u003e\\u003cstrong\\u003eCustomize\\u003c/strong\\u003e: View, change, and interact with the content on this page\\u003c/li\\u003e\\n        \\u003cli class=\\\"list-group-item\\\"\\u003e\\u003cstrong\\u003eAppBuilder\\u003c/strong\\u003e: Open advanced configuration tools\\u003c/li\\u003e\\n        \\u003cli class=\\\"list-group-item\\\"\\u003e\\u003cstrong\\u003eUI Settings\\u003c/strong\\u003e: Adjust your site’s look \\u0026amp; feel—fonts, colors, and CSS\\u003c/li\\u003e\\n      \\u003c/ul\\u003e\\n    \\u003c/div\\u003e\\n  \\u003c/div\\u003e\\n\\n\\n\\u003c/div\\u003e\\n\",\"Align\":{\"Expression\":\"\",\"Value\":\"left\",\"IsExpression\":false,\"Parameters\":{}},\"SaveToReport\":false}</InputData>\r\n      <IsRequired>False</IsRequired>\r\n      <IsActive>True</IsActive>\r\n      <EnableCondition />\r\n      <CssClass><![CDATA[]]></CssClass>\r\n      <CssStyles><![CDATA[]]></CssStyles>\r\n      <LabelCssClass><![CDATA[]]></LabelCssClass>\r\n      <LabelCssStyles><![CDATA[]]></LabelCssStyles>\r\n      <CustomValidator1 />\r\n      <CustomValidator2 />\r\n      <ValidationGroup />\r\n      <GroupValidator />\r\n      <DisableAutocomplete>False</DisableAutocomplete>\r\n      <ViewOrder>2</ViewOrder>\r\n      <RowIndex>2</RowIndex>\r\n      <ColSpan>6</ColSpan>\r\n      <ColOffset>3</ColOffset>\r\n    </Field>\r\n  </Fields>\r\n  <Settings>\r\n    <Title>Getting Started with Plant an App</Title>\r\n    <CssName>getting-started-with-plant-an-app</CssName>\r\n    <FrontEndTemplate>&lt;div&gt;&lt;span&gt;&lt;a href=\"[FormUrl]\"&gt;Click here to change.&lt;/a&gt;&lt;/span&gt;&lt;/div&gt;</FrontEndTemplate>\r\n    <HasCustomLayout>False</HasCustomLayout>\r\n    <ShowLoading>False</ShowLoading>\r\n    <LoadingBarsColor>#00c0ef</LoadingBarsColor>\r\n    <LoadingBackgroundColor>#fff</LoadingBackgroundColor>\r\n    <LoadingText />\r\n    <TabsProLoading>False</TabsProLoading>\r\n    <LayoutHtml><![CDATA[&lt;div style=&quot;width: 40%; float: left; margin: 0px 20px 0px 0px;&quot;&gt;[Fields:NewField]&lt;/div&gt;\r\n&lt;div style=&quot;width: 40%; float: left; margin: 0px 20px 0px 0px;&quot;&gt;[Fields:NewField]&lt;/div&gt;\r\n&lt;div style=&quot;clear: both;&quot;&gt;&lt;/div&gt;]]></LayoutHtml>\r\n    <LabelAlign>top</LabelAlign>\r\n    <LabelWidth>3</LabelWidth>\r\n    <FieldSpacing>normal</FieldSpacing>\r\n    <OpenFormMode>Always</OpenFormMode>\r\n    <FormTemplate>bootstrap5</FormTemplate>\r\n    <IsDebug>False</IsDebug>\r\n    <EnableReports>False</EnableReports>\r\n    <ClientSideValidation>True</ClientSideValidation>\r\n    <RequiredFieldAllowsWhiteSpace>False</RequiredFieldAllowsWhiteSpace>\r\n    <OnFocusoutValidation>False</OnFocusoutValidation>\r\n    <ShowTooltips>False</ShowTooltips>\r\n    <ShowTooltipTitle>True</ShowTooltipTitle>\r\n    <ShowFormCondition />\r\n    <InitJs><![CDATA[]]></InitJs>\r\n    <PopupWidth>400</PopupWidth>\r\n    <WidthCoordinate>px</WidthCoordinate>\r\n    <PopupHeight>300</PopupHeight>\r\n    <SubmitHiddenFields>False</SubmitHiddenFields>\r\n    <CacheFormInit>False</CacheFormInit>\r\n    <IncludeFontAwesome>True</IncludeFontAwesome>\r\n    <FloatingLabels>False</FloatingLabels>\r\n    <EnableEmbed>False</EnableEmbed>\r\n    <AngularnoConflict>True</AngularnoConflict>\r\n    <TextColor />\r\n    <Padding>0</Padding>\r\n    <PopupName />\r\n    <RootClasses />\r\n    <RevisionNumber>71</RevisionNumber>\r\n    <RevisionLastChangedBy>dale.warner@plantanapp.com</RevisionLastChangedBy>\r\n    <RevisionLastChangedDate>2025-12-16T15:57:39.9263058+00:00</RevisionLastChangedDate>\r\n  </Settings>\r\n  <Actions xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\r\n    <ActionInfo>\r\n      <ModuleId>354</ModuleId>\r\n      <FieldName>ClearthisHomePage</FieldName>\r\n      <EventName>click</EventName>\r\n      <Metadata />\r\n      <OrderIndex>0</OrderIndex>\r\n      <ActionType>SoftDeleteModule</ActionType>\r\n      <ActionData>{\"PageId\":{\"IsExpression\":false,\"Expression\":\"\",\"Value\":null},\"ModuleId\":\"[Module:ModuleId]\"}</ActionData>\r\n      <IsDeleted>false</IsDeleted>\r\n    </ActionInfo>\r\n    <ActionInfo>\r\n      <ModuleId>354</ModuleId>\r\n      <FieldName>ClearthisHomePage</FieldName>\r\n      <EventName>click</EventName>\r\n      <Metadata />\r\n      <OrderIndex>1</OrderIndex>\r\n      <ActionType>ShowToastAndContinue</ActionType>\r\n      <ActionData>{\"Heading\":\"Getting Started with Plant an App has been moved to the Recycle Bin.\",\"Message\":\"&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Your page will refresh shortly.&lt;/p&gt;\",\"Icon\":{\"IsExpression\":false,\"Expression\":\"\",\"Value\":\"default\"},\"BgColor\":\"green\",\"Transition\":{\"IsExpression\":false,\"Expression\":\"\",\"Value\":\"fade\"},\"AllowToastClose\":false,\"CallBackJsCode\":null,\"HideTime\":\"10000\",\"Stack\":\"1\",\"ToastPosition\":{\"IsExpression\":false,\"Expression\":\"\",\"Value\":\"mid-center\"},\"TextAlignment\":{\"IsExpression\":false,\"Expression\":\"\",\"Value\":\"left\"},\"ShowLoader\":true,\"LoaderColor\":\"white\"}</ActionData>\r\n      <IsDeleted>false</IsDeleted>\r\n    </ActionInfo>\r\n    <ActionInfo>\r\n      <ModuleId>354</ModuleId>\r\n      <FieldName>ClearthisHomePage</FieldName>\r\n      <EventName>click</EventName>\r\n      <Metadata />\r\n      <OrderIndex>2</OrderIndex>\r\n      <ActionType>Wait</ActionType>\r\n      <ActionData>{\"TimeMs\":\"10000\"}</ActionData>\r\n      <IsDeleted>false</IsDeleted>\r\n    </ActionInfo>\r\n  </Actions>\r\n</ActionForm>",
+    "ContentVersion": "06.00.39.00"
+  }
+}

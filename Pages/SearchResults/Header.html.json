@@ -1,0 +1,122 @@
+{
+  "Kind": "Module",
+  "Format": 1,
+  "GlobalId": "1a759b3d-59a0-49f5-8c2a-a7e279334f56",
+  "Name": "Header",
+  "Model": {
+    "Type": "DNN_HTML",
+    "Definition": "Text/HTML",
+    "Settings": {
+      "AllowIndex": "False",
+      "HtmlText_ReplaceTokens": "False",
+      "HtmlText_SearchDescLength": "100",
+      "HtmlText_UseDecorate": "True",
+      "WorkFlowID": "1"
+    },
+    "Permissions": [
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "CONTENT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "CONTENT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "DELETE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "DELETE",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EDIT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EXPORT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "EXPORT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "IMPORT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "IMPORT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "MANAGE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_MODULE_DEFINITION",
+        "Key": "MANAGE",
+        "Role": "Content Managers",
+        "Allow": true
+      }
+    ],
+    "InheritViewPermissions": true,
+    "Placement": {
+      "Title": "Header",
+      "Pane": "ContentPane",
+      "Order": 1,
+      "Container": "",
+      "DisplayTitle": true,
+      "DisplayPrint": false,
+      "DisplaySyndicate": false,
+      "Header": "",
+      "Footer": "",
+      "Alignment": "",
+      "Color": "",
+      "Border": "",
+      "CacheTime": 0,
+      "CacheMethod": "",
+      "Visibility": "Maximized",
+      "Settings": {
+        "AllowIndex": "False"
+      }
+    },
+    "ContentText": {
+      "File": "Header.html"
+    },
+    "ContentVersion": "10.04.01.00"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "Kind": "Page",
+  "Format": 1,
+  "GlobalId": "853c13d6-67ef-4c4f-b783-a96fa1c55599",
+  "Name": "404 Error Page",
+  "Model": {
+    "Path": "/404ErrorPage",
+    "Title": "404 Error Page",
+    "Description": "",
+    "Keywords": "",
+    "Visible": false,
+    "DisableLink": false,
+    "Secure": false,
+    "Skin": "[G]skins/pagebuilder/default-bs5.ascx",
+    "Container": "",
+    "HeadText": "",
+    "SiteMapPriority": 0.0,
+    "Permissions": [
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "ADD",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "ADD",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "CONTENT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "CONTENT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "COPY",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "COPY",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "DELETE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "DELETE",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "EDIT",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "EDIT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "EDIT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "EXPORT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "EXPORT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "IMPORT",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "IMPORT",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "MANAGE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "MANAGE",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "NAVIGATE",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "NAVIGATE",
+        "Role": "Content Managers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "All Users",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "Content Editors",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "Content Managers",
+        "Allow": true
+      }
+    ],
+    "Settings": {
+      "AllowIndex": "False",
+      "DoNotRedirect": "False",
+      "LinkNewWindow": "False"
+    }
+  }
+}
