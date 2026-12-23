@@ -30,7 +30,7 @@
     ],
     "Actions": [
       {
-        "GlobalId": "266002c0-b698-41be-8704-d14b05c5e016",
+        "GlobalId": "4dc08f51-5b9e-4464-9bea-813983587e13",
         "ActionType": "ApplyTokens",
         "Description": "Greet v1",
         "OrderIndex": 0,
@@ -38,14 +38,14 @@
         "DiagramUID": "Activity_0vaeqm0",
         "ActionParameters": [
           {
-            "GlobalId": "41688a97-b69b-430b-aa3c-6e8fc5733038",
+            "GlobalId": "21cba1e3-3068-447b-acf5-6edc85e0da0d",
             "Name": "RecursionCount",
             "Value": "1",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "3df2492d-9bfc-4a12-b074-e6e8e115b167",
+            "GlobalId": "74bc35f4-dd32-4d36-ac60-a21e1c0508fb",
             "Name": "Tokens",
             "Value": [
               {
