@@ -1,0 +1,44 @@
+{
+  "Kind": "AppBuilder.Entity",
+  "Format": 1,
+  "GlobalId": "de673a76-21ab-5cf3-b29c-706694bb74f9",
+  "Name": "Repro 13079 Dep",
+  "Model": {
+    "PluralName": "Repro 13079 Deps",
+    "Icon": "table",
+    "Namespace": "03b121a8-9a96-5fa8-b111-ae09ad3338ec",
+    "NamespaceName": "Repro13079Dep",
+    "RecordName": "515f6c7c-12fc-5a28-8d78-b362e8d0c179",
+    "EnableIndexing": false,
+    "ShowDashboardModule": false,
+    "GenerateApiAccess": false,
+    "DisplayInMenu": false,
+    "SupportsOwnership": false,
+    "FormEngine": "Form2",
+    "Page": "b605a9ca-62e9-4a6b-aa2f-73b0a29fa8a8",
+    "Properties": [
+      {
+        "GlobalId": "515f6c7c-12fc-5a28-8d78-b362e8d0c179",
+        "Name": "Label",
+        "Type": "Text",
+        "IsRequired": true,
+        "IsSearchable": true,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 1
+      },
+      {
+        "GlobalId": "63d4bcf5-a3dc-520b-b247-4050fd603255",
+        "Name": "Amount",
+        "Type": "Integer",
+        "IsRequired": false,
+        "IsSearchable": false,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 2
+      }
+    ],
+    "Relations": [],
+    "Permissions": []
+  }
+}
