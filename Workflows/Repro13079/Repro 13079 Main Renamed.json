@@ -1,0 +1,67 @@
+{
+  "Kind": "AppBuilder.Workflow",
+  "Format": 1,
+  "GlobalId": "bf78b336-b0be-4041-a25b-9896642c706b",
+  "Name": "Repro 13079 Main Renamed",
+  "Model": {
+    "Description": "Main version three (moved, no deps)",
+    "Namespace": "c86a299e-ed9d-5e4f-81ee-aec6197aa5f9",
+    "NamespaceName": "Repro13079",
+    "IsDebug": false,
+    "RestrictExecute": false,
+    "Permissions": [],
+    "Inputs": [
+      {
+        "Name": "Label",
+        "InputType": "Text",
+        "Required": false,
+        "DefaultValue": "Third",
+        "Order": 0
+      }
+    ],
+    "Outputs": [
+      {
+        "Name": "DepId",
+        "InputType": "Text",
+        "Required": false,
+        "DefaultValue": "[DepId]",
+        "Order": 0
+      }
+    ],
+    "Actions": [
+      {
+        "GlobalId": "2061dbad-112b-5666-bacf-ac9361abf7bf",
+        "ActionType": "ApplyTokens",
+        "Description": "No deps any more",
+        "OrderIndex": 0,
+        "IsDisabled": false,
+        "DiagramUID": "Activity_0l1vk1l",
+        "ActionParameters": [
+          {
+            "GlobalId": "07417c6a-4d54-540c-8075-b2c66e2858a6",
+            "Name": "RecursionCount",
+            "Value": "1",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "de167ecf-131c-5d1d-8a35-4630accfe8ac",
+            "Name": "Tokens",
+            "Value": [
+              {
+                "name": "DepId",
+                "value": "none"
+              }
+            ],
+            "IsExpression": false,
+            "OrderIndex": 0
+          }
+        ]
+      }
+    ],
+    "Diagram": {
+      "File": "Repro 13079 Main Renamed.bpmn",
+      "Layout": "OneLine"
+    }
+  }
+}
