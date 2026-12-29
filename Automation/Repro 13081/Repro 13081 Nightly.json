@@ -1,0 +1,78 @@
+{
+  "Kind": "Automation.Job",
+  "Format": 1,
+  "GlobalId": "318700db-a151-48dd-a0b2-677edff266f0",
+  "Name": "Repro 13081 Nightly",
+  "Model": {
+    "Namespace": "ebf4456e-c6a0-5aa7-8c96-642b857a9f00",
+    "NamespaceName": "Repro 13081",
+    "IsEnabled": false,
+    "IsDebug": false,
+    "Triggers": [
+      {
+        "GlobalId": "4a06f950-695f-4aba-a3de-6f9c9b54a8b6",
+        "Type": "Daily",
+        "IsEnabled": true,
+        "Parameters": {
+          "Time": "02:00",
+          "DaysOfWeek": {
+            "MON": true,
+            "TUE": true,
+            "WED": true,
+            "THU": true,
+            "FRI": true,
+            "SAT": true,
+            "SUN": true
+          },
+          "SkipIfRunning": true,
+          "OnMissfire": {
+            "Value": "DoNothing"
+          }
+        },
+        "TimeZone": "UTC"
+      }
+    ],
+    "Actions": [
+      {
+        "GlobalId": "a11dfa50-2d1e-4be5-8d15-ef0bf0fd9fe1",
+        "ActionType": "ExecuteWorkflowGeneric",
+        "OrderIndex": 0,
+        "IsDisabled": false,
+        "ActionParameters": [
+          {
+            "GlobalId": "f800a6d7-de2e-4f1b-bef2-915289c4c60d",
+            "Name": "BaseOutputTokenName",
+            "Value": "W",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "d121914c-b7ce-414d-a77e-b44dcb860fa9",
+            "Name": "ContinueOnError",
+            "Value": false,
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "3fed26bd-bb1b-4474-8bee-b3f0eb411a49",
+            "Name": "WorkflowGlobalId",
+            "Value": "8e567128-1b9b-52be-b05c-85f0630b194d",
+            "IsExpression": true,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "73da7e88-ac5c-4780-976c-5cc4c9b81e3f",
+            "Name": "WorkflowInputsList",
+            "Value": [],
+            "IsExpression": false,
+            "OrderIndex": 0
+          }
+        ]
+      }
+    ],
+    "OnErrorActions": [],
+    "CalledWorkflows": {
+      "8e567128-1b9b-52be-b05c-85f0630b194d": "Repro 13081 Ping"
+    }
+  }
+}

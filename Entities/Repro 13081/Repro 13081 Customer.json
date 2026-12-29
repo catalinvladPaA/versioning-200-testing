@@ -1,0 +1,45 @@
+{
+  "Kind": "AppBuilder.Entity",
+  "Format": 1,
+  "GlobalId": "98ee8731-63c5-55e2-a599-00e050cdb427",
+  "Name": "Repro 13081 Customer",
+  "Model": {
+    "PluralName": "Repro 13081 Customers",
+    "Icon": "table",
+    "Namespace": "ebf4456e-c6a0-5aa7-8c96-642b857a9f00",
+    "NamespaceName": "Repro 13081",
+    "RecordName": "02bcde60-9902-5055-83fb-48cbe32dafe8",
+    "EnableIndexing": false,
+    "ShowDashboardModule": false,
+    "GenerateApiAccess": false,
+    "DisplayInMenu": false,
+    "SupportsOwnership": false,
+    "FormEngine": "Form2",
+    "Page": "440b4484-59a8-4114-bf1f-e0ec9ec7b4a2",
+    "ParentPage": "d5ee42be-f276-4732-b3b2-24324a5f68d3",
+    "Properties": [
+      {
+        "GlobalId": "02bcde60-9902-5055-83fb-48cbe32dafe8",
+        "Name": "Name",
+        "Type": "Text",
+        "IsRequired": true,
+        "IsSearchable": true,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 1
+      },
+      {
+        "GlobalId": "608d4e31-1b1e-5023-926b-d88e84e70b04",
+        "Name": "Email",
+        "Type": "Email",
+        "IsRequired": false,
+        "IsSearchable": false,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 2
+      }
+    ],
+    "Relations": [],
+    "Permissions": []
+  }
+}

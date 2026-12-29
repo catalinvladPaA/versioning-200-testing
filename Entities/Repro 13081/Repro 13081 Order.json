@@ -1,0 +1,67 @@
+{
+  "Kind": "AppBuilder.Entity",
+  "Format": 1,
+  "GlobalId": "8a157af4-016f-5608-979c-70b837b5f9a6",
+  "Name": "Repro 13081 Order",
+  "Model": {
+    "PluralName": "Repro 13081 Orders",
+    "Icon": "table",
+    "Namespace": "ebf4456e-c6a0-5aa7-8c96-642b857a9f00",
+    "NamespaceName": "Repro 13081",
+    "RecordName": "f3cc92af-2716-56ea-bbd6-aca37ec71b93",
+    "EnableIndexing": false,
+    "ShowDashboardModule": false,
+    "GenerateApiAccess": false,
+    "DisplayInMenu": false,
+    "SupportsOwnership": false,
+    "FormEngine": "Form2",
+    "Page": "acc65e90-7164-44f4-8ba2-425a0b102624",
+    "ParentPage": "d5ee42be-f276-4732-b3b2-24324a5f68d3",
+    "Properties": [
+      {
+        "GlobalId": "f3cc92af-2716-56ea-bbd6-aca37ec71b93",
+        "Name": "Number",
+        "Type": "Text",
+        "IsRequired": true,
+        "IsSearchable": true,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 1
+      },
+      {
+        "GlobalId": "70ddba0e-fdd1-58c8-864a-f92ea0435a14",
+        "Name": "Amount",
+        "Type": "Money",
+        "IsRequired": false,
+        "IsSearchable": false,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 2
+      },
+      {
+        "GlobalId": "a64671a2-0fb8-5592-ac5e-bd5edc6d7f2d",
+        "Name": "Customer",
+        "Type": "EntityRef",
+        "Entity": "98ee8731-63c5-55e2-a599-00e050cdb427",
+        "IsRequired": false,
+        "IsSearchable": false,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 3
+      }
+    ],
+    "Relations": [],
+    "Permissions": [
+      {
+        "Permission": "Can Read",
+        "Role": "Repro 13081 Approver",
+        "Value": "all"
+      },
+      {
+        "Permission": "Can View",
+        "Role": "Repro 13081 Approver",
+        "Value": "all"
+      }
+    ]
+  }
+}

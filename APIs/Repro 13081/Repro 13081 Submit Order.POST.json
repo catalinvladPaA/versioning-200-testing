@@ -1,0 +1,135 @@
+{
+  "Kind": "ApiEndpoint.Method",
+  "Format": 1,
+  "GlobalId": "932362ea-4191-4464-9464-6610c6d3da01",
+  "Name": "Repro 13081 Submit Order",
+  "Model": {
+    "HttpMethod": "POST",
+    "UrlPath": "repro13081/orders",
+    "Namespace": "ebf4456e-c6a0-5aa7-8c96-642b857a9f00",
+    "NamespaceName": "Repro 13081",
+    "IsEnabled": true,
+    "UseDetailedValidationResponse": true,
+    "IsDebug": false,
+    "Access": "JWT",
+    "OAuthValidateAudience": false,
+    "CrossDomainPolicy": "Public",
+    "CacheResponse": false,
+    "Inputs": [
+      {
+        "Name": "Number",
+        "InputType": "text",
+        "IsEnabled": true,
+        "Validators": [
+          {
+            "Type": "default-required",
+            "IsEnabled": true
+          }
+        ]
+      }
+    ],
+    "Actions": [
+      {
+        "GlobalId": "7ccfe750-c1dc-4d97-904c-9f0463e390d7",
+        "ActionType": "ExecuteWorkflowGeneric",
+        "Description": "Run Repro 13081 Create Order",
+        "OrderIndex": 0,
+        "IsDisabled": false,
+        "ActionParameters": [
+          {
+            "GlobalId": "16df317e-c31a-4790-baa1-3e7bdc8babdc",
+            "Name": "BaseOutputTokenName",
+            "Value": "W",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "e7ac9c68-80cd-48b1-8b97-5166f8b7a8bd",
+            "Name": "ContinueOnError",
+            "Value": false,
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "d4678b13-ae07-42b6-8722-632c3dc8b6e9",
+            "Name": "WorkflowGlobalId",
+            "Value": "044837d5-4ca0-516d-990e-451125b7feb4",
+            "IsExpression": true,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "6c8b57d6-6fed-4c4c-a406-e1a3f81493d4",
+            "Name": "WorkflowInputsList",
+            "Value": [
+              {
+                "WorkflowInputName": {
+                  "GlobalId": "526f83ad-01b1-4667-8da3-2912447e1d4b",
+                  "Name": "WorkflowInputName",
+                  "Value": {
+                    "IsExpression": true,
+                    "Expression": "Number",
+                    "Value": ""
+                  },
+                  "IsExpression": true,
+                  "OrderIndex": 0
+                },
+                "WorkflowInputValue": {
+                  "GlobalId": "917b4cd4-c7af-4c0a-9502-0f066ef27452",
+                  "Name": "WorkflowInputValue",
+                  "Value": {
+                    "IsExpression": false,
+                    "Expression": "",
+                    "Value": "[Number]"
+                  },
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                }
+              }
+            ],
+            "IsExpression": false,
+            "OrderIndex": 0
+          }
+        ]
+      },
+      {
+        "GlobalId": "6a5ce885-7c1d-4539-94a1-c71276ef1581",
+        "ActionType": "RawResponse",
+        "Description": "Answer with the workflow's outputs",
+        "OrderIndex": 1,
+        "IsDisabled": false,
+        "ActionParameters": [
+          {
+            "GlobalId": "0c71d9d3-7156-42f9-ae27-9de843857bfa",
+            "Name": "Content",
+            "Value": "[W:$json]",
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "10358918-d34d-4216-a3cc-6a37ebd8f4e4",
+            "Name": "Headers",
+            "Value": [
+              {
+                "name": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "IsExpression": false,
+            "OrderIndex": 0
+          },
+          {
+            "GlobalId": "983532ef-f561-45ea-9ba4-7c80adb52f0b",
+            "Name": "HttpCode",
+            "Value": "200",
+            "IsExpression": false,
+            "OrderIndex": 0
+          }
+        ]
+      }
+    ],
+    "OnErrorActions": [],
+    "CalledWorkflows": {
+      "044837d5-4ca0-516d-990e-451125b7feb4": "Repro 13081 Create Order"
+    }
+  }
+}
