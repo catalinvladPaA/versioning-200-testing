@@ -10,11 +10,11 @@
     "IsDebug": false,
     "Triggers": [
       {
-        "GlobalId": "4a06f950-695f-4aba-a3de-6f9c9b54a8b6",
+        "GlobalId": "6070b9bf-128d-4af4-a488-5e61d4a47c30",
         "Type": "Daily",
         "IsEnabled": true,
         "Parameters": {
-          "Time": "02:00",
+          "Time": "03:00",
           "DaysOfWeek": {
             "MON": true,
             "TUE": true,
@@ -34,34 +34,34 @@
     ],
     "Actions": [
       {
-        "GlobalId": "a11dfa50-2d1e-4be5-8d15-ef0bf0fd9fe1",
+        "GlobalId": "ff8f35cd-4d7c-4f08-b0f6-f2b851838eb9",
         "ActionType": "ExecuteWorkflowGeneric",
         "OrderIndex": 0,
         "IsDisabled": false,
         "ActionParameters": [
           {
-            "GlobalId": "f800a6d7-de2e-4f1b-bef2-915289c4c60d",
+            "GlobalId": "1c04a569-5cb8-4bd9-9e6c-a55b97b2b97f",
             "Name": "BaseOutputTokenName",
             "Value": "W",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "d121914c-b7ce-414d-a77e-b44dcb860fa9",
+            "GlobalId": "2a62323a-2192-4252-8031-8978dbcbc119",
             "Name": "ContinueOnError",
             "Value": false,
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "3fed26bd-bb1b-4474-8bee-b3f0eb411a49",
+            "GlobalId": "16d9e1c2-0b0b-41b9-822b-f5d1d2c0ee8e",
             "Name": "WorkflowGlobalId",
-            "Value": "8e567128-1b9b-52be-b05c-85f0630b194d",
+            "Value": "13081000-0000-4000-8000-000000000001",
             "IsExpression": true,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "73da7e88-ac5c-4780-976c-5cc4c9b81e3f",
+            "GlobalId": "d7b8588e-8639-41c7-915d-0513baad30c4",
             "Name": "WorkflowInputsList",
             "Value": [],
             "IsExpression": false,
@@ -72,7 +72,7 @@
     ],
     "OnErrorActions": [],
     "CalledWorkflows": {
-      "8e567128-1b9b-52be-b05c-85f0630b194d": "Repro 13081 Ping"
+      "13081000-0000-4000-8000-000000000001": "Repro 13081 Ping"
     }
   }
 }
