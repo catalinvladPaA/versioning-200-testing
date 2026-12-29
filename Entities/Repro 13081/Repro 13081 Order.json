@@ -29,9 +29,9 @@
         "Order": 1
       },
       {
-        "GlobalId": "06d8240c-c42b-5128-8aec-f24823abf447",
-        "Name": "Priority",
-        "Type": "Text",
+        "GlobalId": "70ddba0e-fdd1-58c8-864a-f92ea0435a14",
+        "Name": "Amount",
+        "Type": "Money",
         "IsRequired": false,
         "IsSearchable": false,
         "IsFilterable": false,

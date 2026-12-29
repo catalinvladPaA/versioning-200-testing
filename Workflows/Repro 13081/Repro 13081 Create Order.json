@@ -4,7 +4,7 @@
   "GlobalId": "044837d5-4ca0-516d-990e-451125b7feb4",
   "Name": "Repro 13081 Create Order",
   "Model": {
-    "Description": "v2",
+    "Description": "v1",
     "Namespace": "ebf4456e-c6a0-5aa7-8c96-642b857a9f00",
     "NamespaceName": "Repro 13081",
     "IsDebug": false,
@@ -30,13 +30,13 @@
         "Name": "Version",
         "InputType": "Text",
         "Required": false,
-        "DefaultValue": "v2",
+        "DefaultValue": "v1",
         "Order": 1
       }
     ],
     "Actions": [
       {
-        "GlobalId": "58a8485c-eaf2-4e6a-8f33-62270d7611e1",
+        "GlobalId": "7e29b1b0-d5e0-49b4-b01e-4498ab3e974e",
         "ActionType": "PlantAnApp.CreateEntity.8a157af4-016f-5608-979c-70b837b5f9a6",
         "Description": "Create the order",
         "OrderIndex": 0,
@@ -44,14 +44,14 @@
         "DiagramUID": "Activity_0ekcuog",
         "ActionParameters": [
           {
-            "GlobalId": "0e310353-3868-44de-b02f-ad61f5d3824e",
+            "GlobalId": "f1d01d2b-6d6c-402b-a6d0-5f96e7a932f5",
             "Name": "Number",
             "Value": "[Number]",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "b8fc8386-8e85-4926-bd5e-834385ae49c7",
+            "GlobalId": "8be211c8-bef6-4229-b86a-207e1aa577af",
             "Name": "OutputToken",
             "Value": "NewId",
             "IsExpression": false,

@@ -1,10 +1,10 @@
 {
   "Kind": "AppBuilder.Workflow",
   "Format": 1,
-  "GlobalId": "13081000-0000-4000-8000-000000000001",
+  "GlobalId": "8e567128-1b9b-52be-b05c-85f0630b194d",
   "Name": "Repro 13081 Ping",
   "Model": {
-    "Description": "v2, created again by hand: same name, other GlobalId",
+    "Description": "v1",
     "Namespace": "ebf4456e-c6a0-5aa7-8c96-642b857a9f00",
     "NamespaceName": "Repro 13081",
     "IsDebug": false,
@@ -22,22 +22,22 @@
     ],
     "Actions": [
       {
-        "GlobalId": "df3aef82-4f4c-4e6d-a17e-4b2fd499029f",
+        "GlobalId": "5ece21b2-f672-4867-b845-48ea2814e687",
         "ActionType": "RunSql",
         "Description": "A harmless query",
         "OrderIndex": 0,
         "IsDisabled": false,
-        "DiagramUID": "Activity_01okay1k",
+        "DiagramUID": "Activity_01hzpg1a",
         "ActionParameters": [
           {
-            "GlobalId": "446fca3d-0285-4756-974d-c8c9ed9a407e",
+            "GlobalId": "cf0e6ddb-63eb-4a5e-a73a-fbc8f8f2ceeb",
             "Name": "OutputTokenName",
             "Value": "R",
             "IsExpression": false,
             "OrderIndex": 0
           },
           {
-            "GlobalId": "47afb3a6-41b8-46bf-bd5b-6e0e92f85818",
+            "GlobalId": "256c911e-0a9b-464e-9f17-3845af94a0c7",
             "Name": "SqlQuery",
             "Value": "SELECT 1 AS One",
             "IsExpression": false,
